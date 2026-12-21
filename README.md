@@ -13,7 +13,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B)](LICENSE)
 
 <!-- fleet:constellation:start -->
-Part of the [Jordan D. Endres](https://jordanendres.com) Formal Verification Constellation (`aiohttp-codecert`, `#65` async Python `T2` campaign adopting `ConstellationCore v1.1.0` `ByteSec`). See [llms.txt](llms.txt) for machine-readable summary and [AGENTS.md](AGENTS.md) for agent commands.
+Part of the [Jordan D. Endres](https://jordanendres.com) Formal Verification Constellation (`aiohttp-codecert`, `#67` async Python `T2` campaign adopting `ConstellationCore v1.1.0` `ByteSec`). See [llms.txt](llms.txt) for machine-readable summary and [AGENTS.md](AGENTS.md) for agent commands.
 <!-- fleet:constellation:end -->
 
 `AiohttpCodeCert` formally verifies **12 published 2025–2026 pure-Python security advisories (`H01`–`H12`)** in pinned **`aio-libs/aiohttp` tag `v3.14.5`** (`f17c631bddcfd4ec712342db28f1d3381a3fec71`, Apache-2.0) using **Pure-`Init` Lean 4.37.0** (zero Mathlib, axioms strictly `<= {propext}`, zero `Classical.choice`, zero `Quot.sound`, zero `sorryAx`) bound directly to live pure-Python `aiohttp v3.14.5` (`AIOHTTP_NO_EXTENSIONS=1`) via 100% offline CPython 3.14 execution.

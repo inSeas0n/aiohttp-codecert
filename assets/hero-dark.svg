@@ -21,7 +21,7 @@
   <rect x="8" y="8" width="884" height="6" rx="3" fill="url(#ah-d-crown)"/>
 
   <rect x="34" y="34" width="268" height="28" rx="14" fill="url(#ah-d-badge)"/>
-  <text x="168" y="53" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">ASYNC PYTHON CODECERT · #65</text>
+  <text x="168" y="53" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">ASYNC PYTHON CODECERT · #67</text>
 
   <text x="34" y="102" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="36" font-weight="700" fill="#F8FAFC">AiohttpCodeCert</text>
   <text x="34" y="132" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#C2C9D6">Pure-Init Lean 4.37.0 Verification of aiohttp v3.14.5 Async HTTP &amp; WebSocket Invariants</text>

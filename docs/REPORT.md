@@ -8,7 +8,7 @@
 
 ## 1. Executive Summary
 
-`AiohttpCodeCert` (`#65`) formally verifies **12 published 2025–2026 pure-Python security advisories (`H01`–`H12`)** in pinned `aio-libs/aiohttp v3.14.5` across four orthogonal asynchronous HTTP and WebSocket security pillars grounded in WebSocket framing [1], permessage-deflate compression [2], HTTP Semantics [3], HTTP/1.1 transfer framing [4], `multipart/form-data` parsing [5], and DEFLATE stream compression [7]. It is the first Python verification campaign to adopt `ConstellationCore v1.1.0` (`ByteSec` Pillar 6 + `Protocol` Pillar 4) verbatim.
+`AiohttpCodeCert` (`#67`) formally verifies **12 published 2025–2026 pure-Python security advisories (`H01`–`H12`)** in pinned `aio-libs/aiohttp v3.14.5` across four orthogonal asynchronous HTTP and WebSocket security pillars grounded in WebSocket framing [1], permessage-deflate compression [2], HTTP Semantics [3], HTTP/1.1 transfer framing [4], `multipart/form-data` parsing [5], and DEFLATE stream compression [7]. It is the first Python verification campaign to adopt `ConstellationCore v1.1.0` (`ByteSec` Pillar 6 + `Protocol` Pillar 4) verbatim.
 
 Every invariant is proved in **Pure-`Init` Lean 4.37.0** [6] without Mathlib (`0 sorry`, axioms strictly `<= {propext}`, `0 Classical.choice`, `0 Quot.sound`), independently replayed across **5 Palomar Lean kernels** (`KERNEL_PARANOID`, `2.40 s`), and bound directly to read-only `third_party/aiohttp` execution via **Dual-Layer Native Windows CPython 3.14 (`uv` / `pytest`, `AIOHTTP_NO_EXTENSIONS=1`, `0` Docker, `0` WSL2, `0 B` GPU)**:
 
