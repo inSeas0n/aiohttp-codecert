@@ -6,6 +6,7 @@
   <img alt="AiohttpCodeCert — Pure-Init Lean 4.37.0 Verification of aiohttp v3.14.5" src="assets/hero-light.svg" width="900">
 </picture>
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25501956-3085FF)](https://doi.org/10.5281/zenodo.25501956)
 [![Lean 4.37.0](https://img.shields.io/badge/Lean-4.37.0%20Pure--Init-1A73E8)](lean/lean-toolchain)
 [![Palomar 5/5](https://img.shields.io/badge/Palomar-5%2F5%20Kernels-0D9488)](comparator.json)
 [![CVEs 12/12](https://img.shields.io/badge/CVE--Reintro-12%2F12%20Caught-16A34A)](artifacts/rc_cve_reintro_receipt.json)
