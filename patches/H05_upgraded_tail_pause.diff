@@ -1,0 +1,24 @@
+--- a/aiohttp/web_protocol.py
++++ b/aiohttp/web_protocol.py
+@@ -475,11 +475,6 @@
+         # no parser, just store
+         elif self._payload_parser is None and self._upgraded and data:
+             self._message_tail += data
+-            if (
+-                not self._buffer_paused
+-                and len(self._message_tail) >= self._read_bufsize
+-            ):
+-                self._pause_reading_for_buffer()
+ 
+         # feed payload
+         elif data:
+@@ -490,9 +485,6 @@
+                 self.close()
+ 
+     def _resume_reading_if_drained(self) -> None:
+-        # Tested empty-first so a read_bufsize of 0 cannot wedge the connection.
+-        if self._message_tail and len(self._message_tail) >= self._read_bufsize:
+-            return
+ 
+         if not self._upgraded:
+             # Reparse buffered pipelined requests while still marked paused so

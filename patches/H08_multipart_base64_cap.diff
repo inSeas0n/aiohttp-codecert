@@ -1,0 +1,30 @@
+--- a/aiohttp/multipart.py
++++ b/aiohttp/multipart.py
+@@ -375,11 +375,24 @@
+         chunk = carry + fresh
+         self._read_bytes += len(fresh)
+ 
+-        # base64 decodes in quartets and every chunk is decoded on its own, so
+-        # a chunk should not end mid-quartet.
++        # Legacy unbounded base64 lookahead (pre-CVE-2026-128127 behavior)
+         encoding = self.headers.get(CONTENT_TRANSFER_ENCODING)
+         if encoding and encoding.lower() == "base64":
+-            chunk = self._align_base64_chunk(chunk, len(carry) + want)
++            stripped_chunk = b"".join(chunk.split())
++            remainder = len(stripped_chunk) % 4
++            while remainder != 0 and not self.at_eof():
++                over_chunk_size = 4 - remainder
++                over_chunk = b""
++                if self._prev_chunk:
++                    over_chunk = self._prev_chunk[:over_chunk_size]
++                    self._prev_chunk = self._prev_chunk[len(over_chunk) :]
++                if len(over_chunk) != over_chunk_size:
++                    over_chunk += await self._content.read(4 - len(over_chunk))
++                if not over_chunk:
++                    break
++                chunk += over_chunk
++                stripped_chunk = b"".join(chunk.split())
++                remainder = len(stripped_chunk) % 4
+ 
+         if self._read_bytes == self._length:
+             self._at_eof = True

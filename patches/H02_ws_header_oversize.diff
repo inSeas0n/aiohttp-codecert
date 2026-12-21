@@ -1,0 +1,28 @@
+--- a/aiohttp/_websocket/reader_py.py
++++ b/aiohttp/_websocket/reader_py.py
+@@ -518,25 +518,6 @@
+                 else:
+                     self._payload_bytes_to_read = len_flag
+ 
+-                # Reject oversized data frames before buffering any payload
+-                # bytes. Control frames are capped at 125 bytes (checked in
+-                # READ_HEADER) so only text/binary/continuation need this.
+-                if self._max_msg_size and self._frame_opcode in {
+-                    OP_CODE_TEXT,
+-                    OP_CODE_BINARY,
+-                    OP_CODE_CONTINUATION,
+-                }:
+-                    # partial_len declared in reader_c.pxd to keep it in C.
+-                    partial_len = len(self._partial)
+-                    # payload_bytes_to_read is a signed Py_ssize_t C value,
+-                    # use subtraction here to avoid an integer overflow.
+-                    if self._payload_bytes_to_read >= self._max_msg_size - partial_len:
+-                        raise WebSocketError(
+-                            WSCloseCode.MESSAGE_TOO_BIG,
+-                            f"Message size {int(self._payload_bytes_to_read) + partial_len} "
+-                            f"exceeds limit {self._max_msg_size}",
+-                        )
+-
+                 self._state = READ_PAYLOAD_MASK if self._has_mask else READ_PAYLOAD
+ 
+             # read payload mask

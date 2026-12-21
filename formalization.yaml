@@ -1,0 +1,109 @@
+version: "v0.4"
+
+project:
+  name: "aiohttp-codecert"
+  title: "AiohttpCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of aiohttp v3.14.5 Async HTTP & WebSocket Invariants"
+  description: >-
+    Pure-Init Lean 4.37.0 real-code formal verification campaign certifying 12 verified
+    2025-2026 pure-Python aio-libs/aiohttp v3.14.5 CVEs across 4 async HTTP/WebSocket
+    security pillars, adopting ConstellationCore v1.1.0 (ByteSec + Protocol), bound via
+    Dual-Layer CPython 3.14 offline parity (144 Lean-emitted golden vectors) and 12/12
+    isolated TempDir CVE-reintroduction witnesses.
+  authors:
+    - name: "Jordan D. Endres"
+      orcid: "0009-0007-1081-324X"
+  license: "MIT"
+  repository: "https://github.com/inSeas0n/aiohttp-codecert"
+  lake_dir: "lean"
+
+classification:
+  domain: "python_async_http_ws"
+  language: "python"
+  target_software: "aio-libs/aiohttp@v3.14.5"
+  target_commit: "f17c631bddcfd4ec712342db28f1d3381a3fec71"
+  theorem_prover: "Lean 4"
+  lean_toolchain: "leanprover/lean4:v4.37.0"
+  mathlib_free: true
+  axiom_ceiling:
+    - "propext"
+
+sources:
+  - title: "aio-libs/aiohttp v3.14.5 Async Python HTTP Client/Server Framework"
+    url: "https://github.com/aio-libs/aiohttp/tree/v3.14.5"
+    notes: "Pinned read-only at commit f17c631bddcfd4ec712342db28f1d3381a3fec71 (Apache-2.0)."
+  - title: "RFC 6455: The WebSocket Protocol"
+    url: "https://www.rfc-editor.org/rfc/rfc6455"
+    notes: "Authoritative WebSocket framing, RSV bit validation, and close-code semantics."
+  - title: "RFC 7692: Compression Extensions for WebSocket"
+    url: "https://www.rfc-editor.org/rfc/rfc7692"
+    notes: "Authoritative permessage-deflate negotiation and RSV1 gating."
+  - title: "RFC 9112: HTTP/1.1"
+    url: "https://www.rfc-editor.org/rfc/rfc9112"
+    notes: "Authoritative HTTP/1.1 pipelining, message framing, and upgrade semantics."
+
+related_formalizations:
+  - name: "passive-quantum-memory (Palomar Challenge Convention)"
+    url: "https://github.com/pmhayden/passive-quantum-memory"
+    arxiv: "2611.21749"
+    relationship: "other"
+    notes: "Follows the Palomar multi-kernel Lean Challenge.lean and comparator.json verification convention."
+  - name: "constellation-core"
+    url: "https://github.com/inSeas0n/constellation-core"
+    relationship: "builds-on"
+    notes: "Vendors verbatim ConstellationCoreSingle.lean v1.1.0 (1c7e19f886f8, 2,466 LOC) for Protocol.TransSys/Reachable and ByteSec."
+
+automation:
+  lean_toolchain: "leanprover/lean4:v4.37.0"
+  lake_dir: "lean"
+  challenge_file: "lean/Challenge.lean"
+  comparator_file: "comparator.json"
+  golden_vectors_file: "artifacts/golden_vectors.json"
+  total_vectors: 144
+  verify_cmd: "cd lean && lake build && lake env lean -D warningAsError=true -D warn.sorry=true VerifyAxioms.lean"
+
+status:
+  sorry_count: 0
+  lean_pos_files: 52
+  lean_neg_files: 12
+  axioms_allowed:
+    - "propext"
+  main_results:
+    - declaration: "AiohttpCodeCert.Proofs.MasterSoundness.all_aiohttp_security_invariants_sound"
+      file: "lean/AiohttpCodeCert/Proofs/MasterSoundness.lean"
+      description: "Master conjunction certifying all 12 pure-Python aiohttp v3.14.5 security invariants (H01-H12)."
+    - declaration: "AiohttpCodeCert.Proofs.WebSocketProofs.h01_ws_queue_overhead_pause"
+      file: "lean/AiohttpCodeCert/Proofs/WebSocketProofs.lean"
+      description: "CVE-2026-128132: WebSocketDataQueue charges 128 B MSG_SIZE_OVERHEAD per message and pauses reading past queue limit."
+    - declaration: "AiohttpCodeCert.Proofs.WebSocketProofs.h02_ws_header_oversize_rejected"
+      file: "lean/AiohttpCodeCert/Proofs/WebSocketProofs.lean"
+      description: "CVE-2026-54274: WebSocketReader rejects oversized multi-chunk data frames at header parse before buffering."
+    - declaration: "AiohttpCodeCert.Proofs.WebSocketProofs.h03_ws_unnegotiated_rsv1_rejected"
+      file: "lean/AiohttpCodeCert/Proofs/WebSocketProofs.lean"
+      description: "CVE-2026-59881: Unnegotiated RSV1 WebSocket frames fail closed with WSCloseCode.PROTOCOL_ERROR."
+    - declaration: "AiohttpCodeCert.Proofs.HttpParserProofs.h04_http_tail_no_duplicate_replay"
+      file: "lean/AiohttpCodeCert/Proofs/HttpParserProofs.lean"
+      description: "CVE-2026-128130: HttpParser.feed_data clears data=EMPTY when parking remainder in self._tail."
+    - declaration: "AiohttpCodeCert.Proofs.HttpParserProofs.h05_upgraded_tail_pauses_at_bufsize"
+      file: "lean/AiohttpCodeCert/Proofs/HttpParserProofs.lean"
+      description: "CVE-2026-128129: RequestHandler pauses reading once upgraded _message_tail reaches _read_bufsize."
+    - declaration: "AiohttpCodeCert.Proofs.HttpParserProofs.h06_pipeline_queue_bounded_and_paused"
+      file: "lean/AiohttpCodeCert/Proofs/HttpParserProofs.lean"
+      description: "CVE-2026-54273: Pipelined HTTP/1 requests stop emitting and pause transport at _max_msg_queue_size."
+    - declaration: "AiohttpCodeCert.Proofs.DecompBodyProofs.h07_deflate_max_length_bounded"
+      file: "lean/AiohttpCodeCert/Proofs/DecompBodyProofs.lean"
+      description: "CVE-2025-69223: DeflateBuffer bounds each ZLibDecompressor.decompress_sync step by max_length."
+    - declaration: "AiohttpCodeCert.Proofs.DecompBodyProofs.h08_multipart_base64_chunk_capped"
+      file: "lean/AiohttpCodeCert/Proofs/DecompBodyProofs.lean"
+      description: "CVE-2026-128127: BodyPartReader._align_base64_chunk caps returned bytes to size and conserves partial quartets in _b64_carry."
+    - declaration: "AiohttpCodeCert.Proofs.DecompBodyProofs.h09_stream_read_nowait_reentrant_bounded"
+      file: "lean/AiohttpCodeCert/Proofs/DecompBodyProofs.lean"
+      description: "CVE-2026-54278: StreamReader._read_nowait(-1) snapshots count=len(_buffer) against re-entrant resume_reading()."
+    - declaration: "AiohttpCodeCert.Proofs.FormCookieProofs.h10_multipart_post_cumulative_max_size"
+      file: "lean/AiohttpCodeCert/Proofs/FormCookieProofs.lean"
+      description: "CVE-2026-34517 + CVE-2025-69228: BaseRequest.post enforces cumulative payload.total_bytes <= client_max_size on every chunk."
+    - declaration: "AiohttpCodeCert.Proofs.FormCookieProofs.h11_security_checks_enforced_under_py_o"
+      file: "lean/AiohttpCodeCert/Proofs/FormCookieProofs.lean"
+      description: "CVE-2025-69227: Explicit ValueError guards stay enforced under python -O (__debug__ == False)."
+    - declaration: "AiohttpCodeCert.Proofs.FormCookieProofs.h12_cookiejar_restricted_unpickler"
+      file: "lean/AiohttpCodeCert/Proofs/FormCookieProofs.lean"
+      description: "CVE-2026-34993: CookieJar.load restricts legacy unpickling strictly to _RestrictedCookieUnpickler._ALLOWED_CLASSES."

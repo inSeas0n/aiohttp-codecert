@@ -1,0 +1,26 @@
+--- a/aiohttp/http_parser.py
++++ b/aiohttp/http_parser.py
+@@ -384,8 +384,6 @@
+                     # any preceding body is consumed before the next request
+                     # line. Resumes via feed_data(b"") when the queue drains.
+                     self._tail = data[start_pos:]
+-                    # The remainder now lives in self._tail only. Don't return it.
+-                    data = EMPTY
+                     break
+                 pos = data.find(SEP, start_pos)
+                 # consume \r\n
+--- a/aiohttp/web_protocol.py
++++ b/aiohttp/web_protocol.py
+@@ -814,11 +814,7 @@
+                 for msg, payload in messages:
+                     self._request_count += 1
+                     self._messages.append((msg, payload))
+-                if len(self._messages) >= self._max_msg_queue_size:
+-                    # Pause the transport, like in data_received().
+-                    self._pause_reading_for_buffer()
+-                elif self._buffer_paused:
+-                    # Resume reading now the tail has been parsed.
++                if self._buffer_paused:
+                     self._resume_reading_if_drained()
+                 # This shouldn't be possible. If a future refactor results in this
+                 # failing, then the code may need to be updated to set the waiter.

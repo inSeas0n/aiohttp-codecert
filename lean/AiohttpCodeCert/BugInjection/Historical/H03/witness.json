@@ -1,0 +1,10 @@
+{
+  "bug_id": "H03_ws_unnegotiated_rsv1",
+  "advisory_id": "CVE-2026-59881",
+  "ghsa_id": "GHSA-mq44-7p77-q5h7",
+  "upstream_commit": "47fb6ae354d4fa22048f4dbe7dbf82b625f0a2f6",
+  "patch": "patches/H03_ws_unnegotiated_rsv1.diff",
+  "patch_sha256": "546c5557788ae3f44e40ab27a778fc08bfdc742845603366df2fd7b90fc7e011",
+  "witness_token": "WITNESS_H03_WS_UNNEGOTIATED_RSV1_ACCEPTED",
+  "lean_disproof_theorem": "AiohttpCodeCert.BugInjection.Historical.H03.h03_buggy_accepts_unnegotiated_rsv1"
+}

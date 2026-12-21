@@ -1,0 +1,36 @@
+--- a/aiohttp/web_request.py
++++ b/aiohttp/web_request.py
+@@ -811,10 +811,7 @@
+ 
+             payload = self._payload
+             while (field := await multipart.next()) is not None:
+-                # This check is needed for empty payloads, which still add
+-                # overhead without entering the loop and the check below.
+-                if 0 < max_size < payload.total_bytes:
+-                    raise HTTPRequestEntityTooLarge(max_size)
++                # Reverted cumulative payload.total_bytes check across fields
+                 if 0 < max_fields <= len(out):
+                     raise _too_many_fields(max_fields)
+ 
+@@ -871,17 +868,10 @@
+                         )
+                         out.add(field.name, ff)
+                     else:
+-                        # deal with ordinary data
+-                        raw_data = bytearray()
+-                        while chunk := await field.read_chunk():
+-                            if 0 < max_size < payload.total_bytes:
+-                                raise HTTPRequestEntityTooLarge(max_size)
+-                            raw_data.extend(chunk)
+-
+-                        value = bytearray()
+-                        # form-data doesn't support compression, so don't need to check size again.
+-                        async for d in field.decode_iter(raw_data):
+-                            value.extend(d)
++                        # Reverted: buffers entire non-file field and resets size per field
++                        value = bytearray(await field.read(decode=True))
++                        if 0 < max_size < len(value):
++                            raise HTTPRequestEntityTooLarge(max_size)
+ 
+                         if field_ct is None or field_ct.startswith("text/"):
+                             charset = field.get_charset(default="utf-8")

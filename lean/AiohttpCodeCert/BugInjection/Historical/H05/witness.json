@@ -1,0 +1,10 @@
+{
+  "bug_id": "H05_upgraded_tail_pause",
+  "advisory_id": "CVE-2026-128129",
+  "ghsa_id": "GHSA-pw86-h8fm-j323",
+  "upstream_commit": "3d850ee9b92573c7e913821cbcb96005beb3f4df",
+  "patch": "patches/H05_upgraded_tail_pause.diff",
+  "patch_sha256": "c4d8b79fb91e8d4b9c477d1c2491bab8679d64d66457f81502806893da693c5f",
+  "witness_token": "WITNESS_H05_UPGRADED_TAIL_UNBOUNDED",
+  "lean_disproof_theorem": "AiohttpCodeCert.BugInjection.Historical.H05.h05_buggy_never_pauses_upgraded_tail"
+}

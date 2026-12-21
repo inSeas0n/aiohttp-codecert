@@ -1,0 +1,264 @@
+{
+  "schema": "aiohttp_codecert_trust_boundary/v1",
+  "ok": true,
+  "passed": true,
+  "verdict": "PASS_TRUST_BOUNDARY",
+  "repo_root": ".",
+  "files_scanned": 60,
+  "anti_goodhart_vendor_excluded": true,
+  "max_tier1_ratio": 0.05,
+  "tier1_spec_loc": 85,
+  "tier2_model_loc": 350,
+  "disjoint_proof_lean_loc": 1302,
+  "verified_lean_loc": 1652,
+  "safe_host_python_loc": 2560,
+  "project_owned_4strata_loc": 4297,
+  "tier1_project_owned_ratio": 0.019781,
+  "tier1_project_owned_pct": 1.98,
+  "vendored_canon_loc": 2036,
+  "full_5strata_repo_loc": 6333,
+  "full_5strata_tier1_pct": 1.34,
+  "violations": [],
+  "per_file": {
+    "harness/__init__.py": {
+      "stratum": "stratum4_safe_host_python",
+      "loc": 0
+    },
+    "harness/test_parity.py": {
+      "stratum": "stratum4_safe_host_python",
+      "loc": 717
+    },
+    "harness/test_witnesses.py": {
+      "stratum": "stratum4_safe_host_python",
+      "loc": 472
+    },
+    "lean/AiohttpCodeCert/BugInjection/All.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 36
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H01/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 13
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H01/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 9
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H01/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 6
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H02/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 14
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H02/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 9
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H02/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 7
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H03/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 11
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H03/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 9
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H03/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 5
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H04/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 12
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H04/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 9
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H04/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 5
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H05/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 13
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H05/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 9
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H05/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 7
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H06/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 12
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H06/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 9
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H06/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 5
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H07/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 11
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H07/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 9
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H07/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 6
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H08/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 11
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H08/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 9
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H08/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 6
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H09/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 11
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H09/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 8
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H09/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 5
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H10/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 13
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H10/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 9
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H10/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 5
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H11/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 12
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H11/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 9
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H11/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 5
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H12/Disproof.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 12
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H12/NonVacuity.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 9
+    },
+    "lean/AiohttpCodeCert/BugInjection/Historical/H12/Witness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 6
+    },
+    "lean/AiohttpCodeCert/Proofs/DecompBodyProofs.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 102
+    },
+    "lean/AiohttpCodeCert/Proofs/FormCookieProofs.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 111
+    },
+    "lean/AiohttpCodeCert/Proofs/HttpParserProofs.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 132
+    },
+    "lean/AiohttpCodeCert/Proofs/MasterSoundness.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 25
+    },
+    "lean/AiohttpCodeCert/Proofs/WebSocketProofs.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 68
+    },
+    "lean/AiohttpCodeCert/Spec/DecompBody.lean": {
+      "stratum": "stratum2_tier2_model",
+      "loc": 61
+    },
+    "lean/AiohttpCodeCert/Spec/FormCookie.lean": {
+      "stratum": "stratum2_tier2_model",
+      "loc": 106
+    },
+    "lean/AiohttpCodeCert/Spec/HttpParser.lean": {
+      "stratum": "stratum2_tier2_model",
+      "loc": 83
+    },
+    "lean/AiohttpCodeCert/Spec/SecuritySpec.lean": {
+      "stratum": "stratum1_tier1_spec",
+      "loc": 85
+    },
+    "lean/AiohttpCodeCert/Spec/WebSocket.lean": {
+      "stratum": "stratum2_tier2_model",
+      "loc": 100
+    },
+    "lean/AiohttpCodeCert.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 12
+    },
+    "lean/Challenge.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 77
+    },
+    "lean/EmitGoldenVectors.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 368
+    },
+    "lean/Vendor/ConstellationCoreSingle.lean": {
+      "stratum": "stratum5_vendored_canon",
+      "loc": 2036
+    },
+    "lean/VerifyAxioms.lean": {
+      "stratum": "stratum3_disjoint_proofs",
+      "loc": 51
+    },
+    "scripts/audit_live_aiohttp.py": {
+      "stratum": "stratum4_safe_host_python",
+      "loc": 240
+    },
+    "scripts/run_h11_py_o_child.py": {
+      "stratum": "stratum4_safe_host_python",
+      "loc": 158
+    },
+    "scripts/run_py_witness.py": {
+      "stratum": "stratum4_safe_host_python",
+      "loc": 81
+    },
+    "scripts/trust_audit.py": {
+      "stratum": "stratum4_safe_host_python",
+      "loc": 601
+    },
+    "tests/test_aiohttp_codecert.py": {
+      "stratum": "stratum4_safe_host_python",
+      "loc": 291
+    }
+  }
+}

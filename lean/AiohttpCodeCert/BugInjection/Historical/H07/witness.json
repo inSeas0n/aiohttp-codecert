@@ -1,0 +1,10 @@
+{
+  "bug_id": "H07_deflate_max_length",
+  "advisory_id": "CVE-2025-69223",
+  "ghsa_id": "GHSA-6mq8-rvhq-8wgg",
+  "upstream_commit": "2b920c39002cee0ec5b402581779bbaaf7c9138a",
+  "patch": "patches/H07_deflate_max_length.diff",
+  "patch_sha256": "173d4cf0b25a94f269a8663e4908a479133edc49cd45c10ef9c11c8641d6b2b0",
+  "witness_token": "WITNESS_H07_DEFLATE_UNBOUNDED_EXPAND",
+  "lean_disproof_theorem": "AiohttpCodeCert.BugInjection.Historical.H07.h07_buggy_expands_deflate_unboundedly"
+}

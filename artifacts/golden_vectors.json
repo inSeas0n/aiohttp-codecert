@@ -1,0 +1,1017 @@
+{
+  "schema": "aiohttp_codecert_golden_vectors/v1",
+  "lean_toolchain": "leanprover/lean4:v4.37.0",
+  "upstream_target": "aio-libs/aiohttp@v3.14.5",
+  "upstream_commit": "f17c631bddcfd4ec712342db28f1d3381a3fec71",
+  "total_vectors": 144,
+  "vectors": [
+    {
+      "vector_id": "H01-01",
+      "cve_id": "H01",
+      "category": "ws_queue_overhead",
+      "expected_accept": true,
+      "limit": 256, "msg_sizes": [0], "expected_charged": 128, "expected_paused": false
+    },
+    {
+      "vector_id": "H01-02",
+      "cve_id": "H01",
+      "category": "ws_queue_overhead",
+      "expected_accept": true,
+      "limit": 256, "msg_sizes": [0, 0, 0, 0], "expected_charged": 512, "expected_paused": false
+    },
+    {
+      "vector_id": "H01-03",
+      "cve_id": "H01",
+      "category": "ws_queue_overhead",
+      "expected_accept": true,
+      "limit": 256, "msg_sizes": [10, 20], "expected_charged": 286, "expected_paused": false
+    },
+    {
+      "vector_id": "H01-04",
+      "cve_id": "H01",
+      "category": "ws_queue_overhead",
+      "expected_accept": true,
+      "limit": 512, "msg_sizes": [0, 0, 0, 0, 0, 0, 0, 0], "expected_charged": 1024, "expected_paused": false
+    },
+    {
+      "vector_id": "H01-05",
+      "cve_id": "H01",
+      "category": "ws_queue_overhead",
+      "expected_accept": true,
+      "limit": 128, "msg_sizes": [64], "expected_charged": 192, "expected_paused": false
+    },
+    {
+      "vector_id": "H01-06",
+      "cve_id": "H01",
+      "category": "ws_queue_overhead",
+      "expected_accept": true,
+      "limit": 256, "msg_sizes": [100, 100], "expected_charged": 456, "expected_paused": false
+    },
+    {
+      "vector_id": "H01-07",
+      "cve_id": "H01",
+      "category": "ws_queue_overhead",
+      "expected_accept": false,
+      "limit": 256, "msg_sizes": [0, 0, 0, 0, 0], "expected_charged": 640, "expected_paused": true
+    },
+    {
+      "vector_id": "H01-08",
+      "cve_id": "H01",
+      "category": "ws_queue_overhead",
+      "expected_accept": false,
+      "limit": 256, "msg_sizes": [1, 1, 1, 1], "expected_charged": 516, "expected_paused": true
+    },
+    {
+      "vector_id": "H01-09",
+      "cve_id": "H01",
+      "category": "ws_queue_overhead",
+      "expected_accept": false,
+      "limit": 128, "msg_sizes": [0, 0, 0], "expected_charged": 384, "expected_paused": true
+    },
+    {
+      "vector_id": "H01-10",
+      "cve_id": "H01",
+      "category": "ws_queue_overhead",
+      "expected_accept": false,
+      "limit": 512, "msg_sizes": [0, 0, 0, 0, 0, 0, 0, 0, 0], "expected_charged": 1152, "expected_paused": true
+    },
+    {
+      "vector_id": "H01-11",
+      "cve_id": "H01",
+      "category": "ws_queue_overhead",
+      "expected_accept": false,
+      "limit": 256, "msg_sizes": [300, 300], "expected_charged": 856, "expected_paused": true
+    },
+    {
+      "vector_id": "H01-12",
+      "cve_id": "H01",
+      "category": "ws_queue_overhead",
+      "expected_accept": false,
+      "limit": 64, "msg_sizes": [0, 0], "expected_charged": 256, "expected_paused": true
+    },
+    {
+      "vector_id": "H02-01",
+      "cve_id": "H02",
+      "category": "ws_header_oversize",
+      "expected_accept": true,
+      "opcode": "text", "max_msg_size": 256, "partial_len": 0, "declared_len": 10, "first_chunk_len": 4, "expected_buffered": 4
+    },
+    {
+      "vector_id": "H02-02",
+      "cve_id": "H02",
+      "category": "ws_header_oversize",
+      "expected_accept": true,
+      "opcode": "binary", "max_msg_size": 256, "partial_len": 0, "declared_len": 255, "first_chunk_len": 8, "expected_buffered": 8
+    },
+    {
+      "vector_id": "H02-03",
+      "cve_id": "H02",
+      "category": "ws_header_oversize",
+      "expected_accept": true,
+      "opcode": "continuation", "max_msg_size": 256, "partial_len": 100, "declared_len": 155, "first_chunk_len": 8, "expected_buffered": 8
+    },
+    {
+      "vector_id": "H02-04",
+      "cve_id": "H02",
+      "category": "ws_header_oversize",
+      "expected_accept": true,
+      "opcode": "text", "max_msg_size": 0, "partial_len": 0, "declared_len": 512, "first_chunk_len": 8, "expected_buffered": 8
+    },
+    {
+      "vector_id": "H02-05",
+      "cve_id": "H02",
+      "category": "ws_header_oversize",
+      "expected_accept": true,
+      "opcode": "ping", "max_msg_size": 64, "partial_len": 0, "declared_len": 64, "first_chunk_len": 4, "expected_buffered": 4
+    },
+    {
+      "vector_id": "H02-06",
+      "cve_id": "H02",
+      "category": "ws_header_oversize",
+      "expected_accept": true,
+      "opcode": "binary", "max_msg_size": 128, "partial_len": 32, "declared_len": 95, "first_chunk_len": 4, "expected_buffered": 4
+    },
+    {
+      "vector_id": "H02-07",
+      "cve_id": "H02",
+      "category": "ws_header_oversize",
+      "expected_accept": false,
+      "opcode": "text", "max_msg_size": 256, "partial_len": 0, "declared_len": 256, "first_chunk_len": 4, "expected_buffered": 0
+    },
+    {
+      "vector_id": "H02-08",
+      "cve_id": "H02",
+      "category": "ws_header_oversize",
+      "expected_accept": false,
+      "opcode": "binary", "max_msg_size": 256, "partial_len": 0, "declared_len": 512, "first_chunk_len": 8, "expected_buffered": 0
+    },
+    {
+      "vector_id": "H02-09",
+      "cve_id": "H02",
+      "category": "ws_header_oversize",
+      "expected_accept": false,
+      "opcode": "continuation", "max_msg_size": 256, "partial_len": 100, "declared_len": 156, "first_chunk_len": 4, "expected_buffered": 0
+    },
+    {
+      "vector_id": "H02-10",
+      "cve_id": "H02",
+      "category": "ws_header_oversize",
+      "expected_accept": false,
+      "opcode": "text", "max_msg_size": 128, "partial_len": 0, "declared_len": 1024, "first_chunk_len": 16, "expected_buffered": 0
+    },
+    {
+      "vector_id": "H02-11",
+      "cve_id": "H02",
+      "category": "ws_header_oversize",
+      "expected_accept": false,
+      "opcode": "binary", "max_msg_size": 64, "partial_len": 0, "declared_len": 64, "first_chunk_len": 2, "expected_buffered": 0
+    },
+    {
+      "vector_id": "H02-12",
+      "cve_id": "H02",
+      "category": "ws_header_oversize",
+      "expected_accept": false,
+      "opcode": "continuation", "max_msg_size": 128, "partial_len": 64, "declared_len": 64, "first_chunk_len": 4, "expected_buffered": 0
+    },
+    {
+      "vector_id": "H03-01",
+      "cve_id": "H03",
+      "category": "ws_unnegotiated_rsv1",
+      "expected_accept": true,
+      "negotiated_compress": false, "rsv1": false, "rsv2": false, "rsv3": false
+    },
+    {
+      "vector_id": "H03-02",
+      "cve_id": "H03",
+      "category": "ws_unnegotiated_rsv1",
+      "expected_accept": true,
+      "negotiated_compress": true, "rsv1": false, "rsv2": false, "rsv3": false
+    },
+    {
+      "vector_id": "H03-03",
+      "cve_id": "H03",
+      "category": "ws_unnegotiated_rsv1",
+      "expected_accept": true,
+      "negotiated_compress": true, "rsv1": true, "rsv2": false, "rsv3": false
+    },
+    {
+      "vector_id": "H03-04",
+      "cve_id": "H03",
+      "category": "ws_unnegotiated_rsv1",
+      "expected_accept": true,
+      "negotiated_compress": false, "rsv1": false, "rsv2": false, "rsv3": false
+    },
+    {
+      "vector_id": "H03-05",
+      "cve_id": "H03",
+      "category": "ws_unnegotiated_rsv1",
+      "expected_accept": true,
+      "negotiated_compress": true, "rsv1": true, "rsv2": false, "rsv3": false
+    },
+    {
+      "vector_id": "H03-06",
+      "cve_id": "H03",
+      "category": "ws_unnegotiated_rsv1",
+      "expected_accept": true,
+      "negotiated_compress": true, "rsv1": false, "rsv2": false, "rsv3": false
+    },
+    {
+      "vector_id": "H03-07",
+      "cve_id": "H03",
+      "category": "ws_unnegotiated_rsv1",
+      "expected_accept": false,
+      "negotiated_compress": false, "rsv1": true, "rsv2": false, "rsv3": false
+    },
+    {
+      "vector_id": "H03-08",
+      "cve_id": "H03",
+      "category": "ws_unnegotiated_rsv1",
+      "expected_accept": false,
+      "negotiated_compress": false, "rsv1": true, "rsv2": true, "rsv3": false
+    },
+    {
+      "vector_id": "H03-09",
+      "cve_id": "H03",
+      "category": "ws_unnegotiated_rsv1",
+      "expected_accept": false,
+      "negotiated_compress": false, "rsv1": true, "rsv2": false, "rsv3": true
+    },
+    {
+      "vector_id": "H03-10",
+      "cve_id": "H03",
+      "category": "ws_unnegotiated_rsv1",
+      "expected_accept": false,
+      "negotiated_compress": false, "rsv1": false, "rsv2": true, "rsv3": false
+    },
+    {
+      "vector_id": "H03-11",
+      "cve_id": "H03",
+      "category": "ws_unnegotiated_rsv1",
+      "expected_accept": false,
+      "negotiated_compress": false, "rsv1": false, "rsv2": false, "rsv3": true
+    },
+    {
+      "vector_id": "H03-12",
+      "cve_id": "H03",
+      "category": "ws_unnegotiated_rsv1",
+      "expected_accept": false,
+      "negotiated_compress": true, "rsv1": false, "rsv2": true, "rsv3": true
+    },
+    {
+      "vector_id": "H04-01",
+      "cve_id": "H04",
+      "category": "http_tail_replay",
+      "expected_accept": true,
+      "max_msg_queue_size": 2, "num_requests": 1, "upgraded": false, "expected_parser_tail_len": 0, "expected_returned_tail_len": 0
+    },
+    {
+      "vector_id": "H04-02",
+      "cve_id": "H04",
+      "category": "http_tail_replay",
+      "expected_accept": true,
+      "max_msg_queue_size": 2, "num_requests": 2, "upgraded": false, "expected_parser_tail_len": 0, "expected_returned_tail_len": 0
+    },
+    {
+      "vector_id": "H04-03",
+      "cve_id": "H04",
+      "category": "http_tail_replay",
+      "expected_accept": true,
+      "max_msg_queue_size": 4, "num_requests": 3, "upgraded": false, "expected_parser_tail_len": 0, "expected_returned_tail_len": 0
+    },
+    {
+      "vector_id": "H04-04",
+      "cve_id": "H04",
+      "category": "http_tail_replay",
+      "expected_accept": true,
+      "max_msg_queue_size": 4, "num_requests": 4, "upgraded": false, "expected_parser_tail_len": 0, "expected_returned_tail_len": 0
+    },
+    {
+      "vector_id": "H04-05",
+      "cve_id": "H04",
+      "category": "http_tail_replay",
+      "expected_accept": true,
+      "max_msg_queue_size": 8, "num_requests": 5, "upgraded": false, "expected_parser_tail_len": 0, "expected_returned_tail_len": 0
+    },
+    {
+      "vector_id": "H04-06",
+      "cve_id": "H04",
+      "category": "http_tail_replay",
+      "expected_accept": true,
+      "max_msg_queue_size": 4, "num_requests": 1, "upgraded": true, "expected_parser_tail_len": 0, "expected_returned_tail_len": 16
+    },
+    {
+      "vector_id": "H04-07",
+      "cve_id": "H04",
+      "category": "http_tail_replay",
+      "expected_accept": false,
+      "max_msg_queue_size": 2, "num_requests": 3, "upgraded": false, "expected_parser_tail_len": 27, "expected_returned_tail_len": 0
+    },
+    {
+      "vector_id": "H04-08",
+      "cve_id": "H04",
+      "category": "http_tail_replay",
+      "expected_accept": false,
+      "max_msg_queue_size": 2, "num_requests": 5, "upgraded": false, "expected_parser_tail_len": 81, "expected_returned_tail_len": 0
+    },
+    {
+      "vector_id": "H04-09",
+      "cve_id": "H04",
+      "category": "http_tail_replay",
+      "expected_accept": false,
+      "max_msg_queue_size": 4, "num_requests": 6, "upgraded": false, "expected_parser_tail_len": 54, "expected_returned_tail_len": 0
+    },
+    {
+      "vector_id": "H04-10",
+      "cve_id": "H04",
+      "category": "http_tail_replay",
+      "expected_accept": false,
+      "max_msg_queue_size": 4, "num_requests": 8, "upgraded": false, "expected_parser_tail_len": 108, "expected_returned_tail_len": 0
+    },
+    {
+      "vector_id": "H04-11",
+      "cve_id": "H04",
+      "category": "http_tail_replay",
+      "expected_accept": false,
+      "max_msg_queue_size": 1, "num_requests": 3, "upgraded": false, "expected_parser_tail_len": 54, "expected_returned_tail_len": 0
+    },
+    {
+      "vector_id": "H04-12",
+      "cve_id": "H04",
+      "category": "http_tail_replay",
+      "expected_accept": false,
+      "max_msg_queue_size": 3, "num_requests": 7, "upgraded": false, "expected_parser_tail_len": 108, "expected_returned_tail_len": 0
+    },
+    {
+      "vector_id": "H05-01",
+      "cve_id": "H05",
+      "category": "upgraded_tail_pause",
+      "expected_accept": true,
+      "read_bufsize": 256, "chunk_sizes": [64], "expected_tail_len": 64, "expected_paused": false
+    },
+    {
+      "vector_id": "H05-02",
+      "cve_id": "H05",
+      "category": "upgraded_tail_pause",
+      "expected_accept": true,
+      "read_bufsize": 256, "chunk_sizes": [100, 100], "expected_tail_len": 200, "expected_paused": false
+    },
+    {
+      "vector_id": "H05-03",
+      "cve_id": "H05",
+      "category": "upgraded_tail_pause",
+      "expected_accept": true,
+      "read_bufsize": 256, "chunk_sizes": [255], "expected_tail_len": 255, "expected_paused": false
+    },
+    {
+      "vector_id": "H05-04",
+      "cve_id": "H05",
+      "category": "upgraded_tail_pause",
+      "expected_accept": true,
+      "read_bufsize": 512, "chunk_sizes": [128, 128, 128], "expected_tail_len": 384, "expected_paused": false
+    },
+    {
+      "vector_id": "H05-05",
+      "cve_id": "H05",
+      "category": "upgraded_tail_pause",
+      "expected_accept": true,
+      "read_bufsize": 1024, "chunk_sizes": [512, 256], "expected_tail_len": 768, "expected_paused": false
+    },
+    {
+      "vector_id": "H05-06",
+      "cve_id": "H05",
+      "category": "upgraded_tail_pause",
+      "expected_accept": true,
+      "read_bufsize": 128, "chunk_sizes": [64, 63], "expected_tail_len": 127, "expected_paused": false
+    },
+    {
+      "vector_id": "H05-07",
+      "cve_id": "H05",
+      "category": "upgraded_tail_pause",
+      "expected_accept": false,
+      "read_bufsize": 256, "chunk_sizes": [256], "expected_tail_len": 256, "expected_paused": true
+    },
+    {
+      "vector_id": "H05-08",
+      "cve_id": "H05",
+      "category": "upgraded_tail_pause",
+      "expected_accept": false,
+      "read_bufsize": 256, "chunk_sizes": [128, 128], "expected_tail_len": 256, "expected_paused": true
+    },
+    {
+      "vector_id": "H05-09",
+      "cve_id": "H05",
+      "category": "upgraded_tail_pause",
+      "expected_accept": false,
+      "read_bufsize": 256, "chunk_sizes": [200, 100], "expected_tail_len": 300, "expected_paused": true
+    },
+    {
+      "vector_id": "H05-10",
+      "cve_id": "H05",
+      "category": "upgraded_tail_pause",
+      "expected_accept": false,
+      "read_bufsize": 512, "chunk_sizes": [256, 256, 64], "expected_tail_len": 576, "expected_paused": true
+    },
+    {
+      "vector_id": "H05-11",
+      "cve_id": "H05",
+      "category": "upgraded_tail_pause",
+      "expected_accept": false,
+      "read_bufsize": 128, "chunk_sizes": [64, 64], "expected_tail_len": 128, "expected_paused": true
+    },
+    {
+      "vector_id": "H05-12",
+      "cve_id": "H05",
+      "category": "upgraded_tail_pause",
+      "expected_accept": false,
+      "read_bufsize": 64, "chunk_sizes": [32, 32, 32], "expected_tail_len": 96, "expected_paused": true
+    },
+    {
+      "vector_id": "H06-01",
+      "cve_id": "H06",
+      "category": "http_pipeline_queue_bound",
+      "expected_accept": true,
+      "max_msg_queue_size": 4, "num_pipelined": 1, "expected_in_flight": 1, "expected_stashed": 0, "expected_paused": false
+    },
+    {
+      "vector_id": "H06-02",
+      "cve_id": "H06",
+      "category": "http_pipeline_queue_bound",
+      "expected_accept": true,
+      "max_msg_queue_size": 4, "num_pipelined": 2, "expected_in_flight": 2, "expected_stashed": 0, "expected_paused": false
+    },
+    {
+      "vector_id": "H06-03",
+      "cve_id": "H06",
+      "category": "http_pipeline_queue_bound",
+      "expected_accept": true,
+      "max_msg_queue_size": 4, "num_pipelined": 3, "expected_in_flight": 3, "expected_stashed": 0, "expected_paused": false
+    },
+    {
+      "vector_id": "H06-04",
+      "cve_id": "H06",
+      "category": "http_pipeline_queue_bound",
+      "expected_accept": true,
+      "max_msg_queue_size": 8, "num_pipelined": 4, "expected_in_flight": 4, "expected_stashed": 0, "expected_paused": false
+    },
+    {
+      "vector_id": "H06-05",
+      "cve_id": "H06",
+      "category": "http_pipeline_queue_bound",
+      "expected_accept": true,
+      "max_msg_queue_size": 8, "num_pipelined": 7, "expected_in_flight": 7, "expected_stashed": 0, "expected_paused": false
+    },
+    {
+      "vector_id": "H06-06",
+      "cve_id": "H06",
+      "category": "http_pipeline_queue_bound",
+      "expected_accept": true,
+      "max_msg_queue_size": 32, "num_pipelined": 16, "expected_in_flight": 16, "expected_stashed": 0, "expected_paused": false
+    },
+    {
+      "vector_id": "H06-07",
+      "cve_id": "H06",
+      "category": "http_pipeline_queue_bound",
+      "expected_accept": false,
+      "max_msg_queue_size": 4, "num_pipelined": 4, "expected_in_flight": 4, "expected_stashed": 0, "expected_paused": true
+    },
+    {
+      "vector_id": "H06-08",
+      "cve_id": "H06",
+      "category": "http_pipeline_queue_bound",
+      "expected_accept": false,
+      "max_msg_queue_size": 4, "num_pipelined": 8, "expected_in_flight": 4, "expected_stashed": 4, "expected_paused": true
+    },
+    {
+      "vector_id": "H06-09",
+      "cve_id": "H06",
+      "category": "http_pipeline_queue_bound",
+      "expected_accept": false,
+      "max_msg_queue_size": 8, "num_pipelined": 8, "expected_in_flight": 8, "expected_stashed": 0, "expected_paused": true
+    },
+    {
+      "vector_id": "H06-10",
+      "cve_id": "H06",
+      "category": "http_pipeline_queue_bound",
+      "expected_accept": false,
+      "max_msg_queue_size": 8, "num_pipelined": 16, "expected_in_flight": 8, "expected_stashed": 8, "expected_paused": true
+    },
+    {
+      "vector_id": "H06-11",
+      "cve_id": "H06",
+      "category": "http_pipeline_queue_bound",
+      "expected_accept": false,
+      "max_msg_queue_size": 32, "num_pipelined": 32, "expected_in_flight": 32, "expected_stashed": 0, "expected_paused": true
+    },
+    {
+      "vector_id": "H06-12",
+      "cve_id": "H06",
+      "category": "http_pipeline_queue_bound",
+      "expected_accept": false,
+      "max_msg_queue_size": 32, "num_pipelined": 48, "expected_in_flight": 32, "expected_stashed": 16, "expected_paused": true
+    },
+    {
+      "vector_id": "H07-01",
+      "cve_id": "H07",
+      "category": "deflate_max_length",
+      "expected_accept": true,
+      "encoding": "gzip", "max_decompress_size": 4096, "low_water": 4096, "expanded_avail": 1024, "expected_emitted": 1024, "expected_data_available": false
+    },
+    {
+      "vector_id": "H07-02",
+      "cve_id": "H07",
+      "category": "deflate_max_length",
+      "expected_accept": true,
+      "encoding": "gzip", "max_decompress_size": 4096, "low_water": 2048, "expanded_avail": 4096, "expected_emitted": 4096, "expected_data_available": false
+    },
+    {
+      "vector_id": "H07-03",
+      "cve_id": "H07",
+      "category": "deflate_max_length",
+      "expected_accept": true,
+      "encoding": "gzip", "max_decompress_size": 2048, "low_water": 8192, "expanded_avail": 4096, "expected_emitted": 4096, "expected_data_available": false
+    },
+    {
+      "vector_id": "H07-04",
+      "cve_id": "H07",
+      "category": "deflate_max_length",
+      "expected_accept": true,
+      "encoding": "deflate", "max_decompress_size": 4096, "low_water": 4096, "expanded_avail": 512, "expected_emitted": 512, "expected_data_available": false
+    },
+    {
+      "vector_id": "H07-05",
+      "cve_id": "H07",
+      "category": "deflate_max_length",
+      "expected_accept": true,
+      "encoding": "deflate", "max_decompress_size": 4096, "low_water": 2048, "expanded_avail": 4096, "expected_emitted": 4096, "expected_data_available": false
+    },
+    {
+      "vector_id": "H07-06",
+      "cve_id": "H07",
+      "category": "deflate_max_length",
+      "expected_accept": true,
+      "encoding": "deflate", "max_decompress_size": 2048, "low_water": 8192, "expanded_avail": 8192, "expected_emitted": 8192, "expected_data_available": false
+    },
+    {
+      "vector_id": "H07-07",
+      "cve_id": "H07",
+      "category": "deflate_max_length",
+      "expected_accept": false,
+      "encoding": "gzip", "max_decompress_size": 4096, "low_water": 4096, "expanded_avail": 65536, "expected_emitted": 4096, "expected_data_available": true
+    },
+    {
+      "vector_id": "H07-08",
+      "cve_id": "H07",
+      "category": "deflate_max_length",
+      "expected_accept": false,
+      "encoding": "gzip", "max_decompress_size": 2048, "low_water": 2048, "expanded_avail": 32768, "expected_emitted": 2048, "expected_data_available": true
+    },
+    {
+      "vector_id": "H07-09",
+      "cve_id": "H07",
+      "category": "deflate_max_length",
+      "expected_accept": false,
+      "encoding": "gzip", "max_decompress_size": 4096, "low_water": 8192, "expanded_avail": 131072, "expected_emitted": 8192, "expected_data_available": true
+    },
+    {
+      "vector_id": "H07-10",
+      "cve_id": "H07",
+      "category": "deflate_max_length",
+      "expected_accept": false,
+      "encoding": "deflate", "max_decompress_size": 4096, "low_water": 4096, "expanded_avail": 65536, "expected_emitted": 4096, "expected_data_available": true
+    },
+    {
+      "vector_id": "H07-11",
+      "cve_id": "H07",
+      "category": "deflate_max_length",
+      "expected_accept": false,
+      "encoding": "deflate", "max_decompress_size": 2048, "low_water": 2048, "expanded_avail": 32768, "expected_emitted": 2048, "expected_data_available": true
+    },
+    {
+      "vector_id": "H07-12",
+      "cve_id": "H07",
+      "category": "deflate_max_length",
+      "expected_accept": false,
+      "encoding": "deflate", "max_decompress_size": 4096, "low_water": 8192, "expanded_avail": 131072, "expected_emitted": 8192, "expected_data_available": true
+    },
+    {
+      "vector_id": "H08-01",
+      "cve_id": "H08",
+      "category": "multipart_base64_cap",
+      "expected_accept": true,
+      "raw_bytes": [65, 66, 67, 68], "size": 8, "at_end": false, "expected_out_bytes": [65, 66, 67, 68], "expected_carry_bytes": []
+    },
+    {
+      "vector_id": "H08-02",
+      "cve_id": "H08",
+      "category": "multipart_base64_cap",
+      "expected_accept": true,
+      "raw_bytes": [65, 66, 67, 68, 69, 70, 71, 72], "size": 8, "at_end": false, "expected_out_bytes": [65, 66, 67, 68, 69, 70, 71, 72], "expected_carry_bytes": []
+    },
+    {
+      "vector_id": "H08-03",
+      "cve_id": "H08",
+      "category": "multipart_base64_cap",
+      "expected_accept": true,
+      "raw_bytes": [65, 66, 32, 67, 68], "size": 8, "at_end": false, "expected_out_bytes": [65, 66, 32, 67, 68], "expected_carry_bytes": []
+    },
+    {
+      "vector_id": "H08-04",
+      "cve_id": "H08",
+      "category": "multipart_base64_cap",
+      "expected_accept": true,
+      "raw_bytes": [65, 66, 67, 61], "size": 4, "at_end": false, "expected_out_bytes": [65, 66, 67, 61], "expected_carry_bytes": []
+    },
+    {
+      "vector_id": "H08-05",
+      "cve_id": "H08",
+      "category": "multipart_base64_cap",
+      "expected_accept": true,
+      "raw_bytes": [65, 66, 67, 68, 69], "size": 8, "at_end": true, "expected_out_bytes": [65, 66, 67, 68, 69], "expected_carry_bytes": []
+    },
+    {
+      "vector_id": "H08-06",
+      "cve_id": "H08",
+      "category": "multipart_base64_cap",
+      "expected_accept": true,
+      "raw_bytes": [65, 32, 32, 32], "size": 4, "at_end": false, "expected_out_bytes": [65, 32, 32, 32], "expected_carry_bytes": []
+    },
+    {
+      "vector_id": "H08-07",
+      "cve_id": "H08",
+      "category": "multipart_base64_cap",
+      "expected_accept": false,
+      "raw_bytes": [65, 66, 67, 68, 69], "size": 8, "at_end": false, "expected_out_bytes": [65, 66, 67, 68], "expected_carry_bytes": [69]
+    },
+    {
+      "vector_id": "H08-08",
+      "cve_id": "H08",
+      "category": "multipart_base64_cap",
+      "expected_accept": false,
+      "raw_bytes": [65, 66, 67, 68, 69, 70], "size": 8, "at_end": false, "expected_out_bytes": [65, 66, 67, 68], "expected_carry_bytes": [69, 70]
+    },
+    {
+      "vector_id": "H08-09",
+      "cve_id": "H08",
+      "category": "multipart_base64_cap",
+      "expected_accept": false,
+      "raw_bytes": [65, 66, 67, 68, 69, 70, 71], "size": 8, "at_end": false, "expected_out_bytes": [65, 66, 67, 68], "expected_carry_bytes": [69, 70, 71]
+    },
+    {
+      "vector_id": "H08-10",
+      "cve_id": "H08",
+      "category": "multipart_base64_cap",
+      "expected_accept": false,
+      "raw_bytes": [65, 66, 67, 68, 69, 70, 71, 72], "size": 5, "at_end": false, "expected_out_bytes": [65, 66, 67, 68], "expected_carry_bytes": [69, 70, 71, 72]
+    },
+    {
+      "vector_id": "H08-11",
+      "cve_id": "H08",
+      "category": "multipart_base64_cap",
+      "expected_accept": false,
+      "raw_bytes": [65, 66, 67, 68, 13, 10, 69, 70], "size": 8, "at_end": false, "expected_out_bytes": [65, 66, 67, 68, 13, 10], "expected_carry_bytes": [69, 70]
+    },
+    {
+      "vector_id": "H08-12",
+      "cve_id": "H08",
+      "category": "multipart_base64_cap",
+      "expected_accept": false,
+      "raw_bytes": [65, 66, 67, 68, 69, 70, 71, 72, 65, 66], "size": 6, "at_end": false, "expected_out_bytes": [65, 66, 67, 68], "expected_carry_bytes": [69, 70, 71, 72, 65, 66]
+    },
+    {
+      "vector_id": "H09-01",
+      "cve_id": "H09",
+      "category": "stream_read_nowait_reentrant",
+      "expected_accept": true,
+      "initial_chunks": 0, "refill_chunks": 0, "expected_drained_chunks": 0, "expected_remaining_chunks": 0
+    },
+    {
+      "vector_id": "H09-02",
+      "cve_id": "H09",
+      "category": "stream_read_nowait_reentrant",
+      "expected_accept": true,
+      "initial_chunks": 1, "refill_chunks": 0, "expected_drained_chunks": 1, "expected_remaining_chunks": 0
+    },
+    {
+      "vector_id": "H09-03",
+      "cve_id": "H09",
+      "category": "stream_read_nowait_reentrant",
+      "expected_accept": true,
+      "initial_chunks": 2, "refill_chunks": 0, "expected_drained_chunks": 2, "expected_remaining_chunks": 0
+    },
+    {
+      "vector_id": "H09-04",
+      "cve_id": "H09",
+      "category": "stream_read_nowait_reentrant",
+      "expected_accept": true,
+      "initial_chunks": 4, "refill_chunks": 0, "expected_drained_chunks": 4, "expected_remaining_chunks": 0
+    },
+    {
+      "vector_id": "H09-05",
+      "cve_id": "H09",
+      "category": "stream_read_nowait_reentrant",
+      "expected_accept": true,
+      "initial_chunks": 8, "refill_chunks": 0, "expected_drained_chunks": 8, "expected_remaining_chunks": 0
+    },
+    {
+      "vector_id": "H09-06",
+      "cve_id": "H09",
+      "category": "stream_read_nowait_reentrant",
+      "expected_accept": true,
+      "initial_chunks": 0, "refill_chunks": 3, "expected_drained_chunks": 0, "expected_remaining_chunks": 0
+    },
+    {
+      "vector_id": "H09-07",
+      "cve_id": "H09",
+      "category": "stream_read_nowait_reentrant",
+      "expected_accept": false,
+      "initial_chunks": 1, "refill_chunks": 1, "expected_drained_chunks": 1, "expected_remaining_chunks": 1
+    },
+    {
+      "vector_id": "H09-08",
+      "cve_id": "H09",
+      "category": "stream_read_nowait_reentrant",
+      "expected_accept": false,
+      "initial_chunks": 1, "refill_chunks": 4, "expected_drained_chunks": 1, "expected_remaining_chunks": 4
+    },
+    {
+      "vector_id": "H09-09",
+      "cve_id": "H09",
+      "category": "stream_read_nowait_reentrant",
+      "expected_accept": false,
+      "initial_chunks": 2, "refill_chunks": 2, "expected_drained_chunks": 2, "expected_remaining_chunks": 2
+    },
+    {
+      "vector_id": "H09-10",
+      "cve_id": "H09",
+      "category": "stream_read_nowait_reentrant",
+      "expected_accept": false,
+      "initial_chunks": 2, "refill_chunks": 6, "expected_drained_chunks": 2, "expected_remaining_chunks": 6
+    },
+    {
+      "vector_id": "H09-11",
+      "cve_id": "H09",
+      "category": "stream_read_nowait_reentrant",
+      "expected_accept": false,
+      "initial_chunks": 3, "refill_chunks": 5, "expected_drained_chunks": 3, "expected_remaining_chunks": 5
+    },
+    {
+      "vector_id": "H09-12",
+      "cve_id": "H09",
+      "category": "stream_read_nowait_reentrant",
+      "expected_accept": false,
+      "initial_chunks": 4, "refill_chunks": 8, "expected_drained_chunks": 4, "expected_remaining_chunks": 8
+    },
+    {
+      "vector_id": "H10-01",
+      "cve_id": "H10",
+      "category": "multipart_post_max_size",
+      "expected_accept": true,
+      "max_size": 2048, "field_chunks": [[64]], "expected_total_payload": 64
+    },
+    {
+      "vector_id": "H10-02",
+      "cve_id": "H10",
+      "category": "multipart_post_max_size",
+      "expected_accept": true,
+      "max_size": 2048, "field_chunks": [[64, 64]], "expected_total_payload": 128
+    },
+    {
+      "vector_id": "H10-03",
+      "cve_id": "H10",
+      "category": "multipart_post_max_size",
+      "expected_accept": true,
+      "max_size": 2048, "field_chunks": [[100], [100]], "expected_total_payload": 200
+    },
+    {
+      "vector_id": "H10-04",
+      "cve_id": "H10",
+      "category": "multipart_post_max_size",
+      "expected_accept": true,
+      "max_size": 4096, "field_chunks": [[128], [128], [128]], "expected_total_payload": 384
+    },
+    {
+      "vector_id": "H10-05",
+      "cve_id": "H10",
+      "category": "multipart_post_max_size",
+      "expected_accept": true,
+      "max_size": 0, "field_chunks": [[512], [512]], "expected_total_payload": 1024
+    },
+    {
+      "vector_id": "H10-06",
+      "cve_id": "H10",
+      "category": "multipart_post_max_size",
+      "expected_accept": true,
+      "max_size": 2048, "field_chunks": [[32], [32], [32], [32]], "expected_total_payload": 128
+    },
+    {
+      "vector_id": "H10-07",
+      "cve_id": "H10",
+      "category": "multipart_post_max_size",
+      "expected_accept": false,
+      "max_size": 256, "field_chunks": [[300]], "expected_total_payload": 300
+    },
+    {
+      "vector_id": "H10-08",
+      "cve_id": "H10",
+      "category": "multipart_post_max_size",
+      "expected_accept": false,
+      "max_size": 256, "field_chunks": [[150], [150]], "expected_total_payload": 300
+    },
+    {
+      "vector_id": "H10-09",
+      "cve_id": "H10",
+      "category": "multipart_post_max_size",
+      "expected_accept": false,
+      "max_size": 512, "field_chunks": [[200], [200], [200]], "expected_total_payload": 600
+    },
+    {
+      "vector_id": "H10-10",
+      "cve_id": "H10",
+      "category": "multipart_post_max_size",
+      "expected_accept": false,
+      "max_size": 512, "field_chunks": [[180, 180], [200]], "expected_total_payload": 560
+    },
+    {
+      "vector_id": "H10-11",
+      "cve_id": "H10",
+      "category": "multipart_post_max_size",
+      "expected_accept": false,
+      "max_size": 1024, "field_chunks": [[400], [400], [400]], "expected_total_payload": 1200
+    },
+    {
+      "vector_id": "H10-12",
+      "cve_id": "H10",
+      "category": "multipart_post_max_size",
+      "expected_accept": false,
+      "max_size": 384, "field_chunks": [[140], [140], [140]], "expected_total_payload": 420
+    },
+    {
+      "vector_id": "H11-01",
+      "cve_id": "H11",
+      "category": "assert_to_valueerror",
+      "expected_accept": true,
+      "check_kind": "eof_crlf", "debug_mode": true, "tail_bytes": [13, 10], "has_name": true, "eof_count": 0
+    },
+    {
+      "vector_id": "H11-02",
+      "cve_id": "H11",
+      "category": "assert_to_valueerror",
+      "expected_accept": true,
+      "check_kind": "eof_crlf", "debug_mode": false, "tail_bytes": [13, 10], "has_name": true, "eof_count": 0
+    },
+    {
+      "vector_id": "H11-03",
+      "cve_id": "H11",
+      "category": "assert_to_valueerror",
+      "expected_accept": true,
+      "check_kind": "field_name", "debug_mode": true, "tail_bytes": [], "has_name": true, "eof_count": 0
+    },
+    {
+      "vector_id": "H11-04",
+      "cve_id": "H11",
+      "category": "assert_to_valueerror",
+      "expected_accept": true,
+      "check_kind": "field_name", "debug_mode": false, "tail_bytes": [], "has_name": true, "eof_count": 0
+    },
+    {
+      "vector_id": "H11-05",
+      "cve_id": "H11",
+      "category": "assert_to_valueerror",
+      "expected_accept": true,
+      "check_kind": "eof_count", "debug_mode": true, "tail_bytes": [], "has_name": true, "eof_count": 2
+    },
+    {
+      "vector_id": "H11-06",
+      "cve_id": "H11",
+      "category": "assert_to_valueerror",
+      "expected_accept": true,
+      "check_kind": "eof_count", "debug_mode": false, "tail_bytes": [], "has_name": true, "eof_count": 2
+    },
+    {
+      "vector_id": "H11-07",
+      "cve_id": "H11",
+      "category": "assert_to_valueerror",
+      "expected_accept": false,
+      "check_kind": "eof_crlf", "debug_mode": true, "tail_bytes": [88, 88], "has_name": true, "eof_count": 0
+    },
+    {
+      "vector_id": "H11-08",
+      "cve_id": "H11",
+      "category": "assert_to_valueerror",
+      "expected_accept": false,
+      "check_kind": "eof_crlf", "debug_mode": false, "tail_bytes": [88, 88], "has_name": true, "eof_count": 0
+    },
+    {
+      "vector_id": "H11-09",
+      "cve_id": "H11",
+      "category": "assert_to_valueerror",
+      "expected_accept": false,
+      "check_kind": "field_name", "debug_mode": true, "tail_bytes": [], "has_name": false, "eof_count": 0
+    },
+    {
+      "vector_id": "H11-10",
+      "cve_id": "H11",
+      "category": "assert_to_valueerror",
+      "expected_accept": false,
+      "check_kind": "field_name", "debug_mode": false, "tail_bytes": [], "has_name": false, "eof_count": 0
+    },
+    {
+      "vector_id": "H11-11",
+      "cve_id": "H11",
+      "category": "assert_to_valueerror",
+      "expected_accept": false,
+      "check_kind": "eof_count", "debug_mode": true, "tail_bytes": [], "has_name": true, "eof_count": 3
+    },
+    {
+      "vector_id": "H11-12",
+      "cve_id": "H11",
+      "category": "assert_to_valueerror",
+      "expected_accept": false,
+      "check_kind": "eof_count", "debug_mode": false, "tail_bytes": [], "has_name": true, "eof_count": 3
+    },
+    {
+      "vector_id": "H12-01",
+      "cve_id": "H12",
+      "category": "cookiejar_unpickler",
+      "expected_accept": true,
+      "globals": [["http.cookies", "SimpleCookie"]]
+    },
+    {
+      "vector_id": "H12-02",
+      "cve_id": "H12",
+      "category": "cookiejar_unpickler",
+      "expected_accept": true,
+      "globals": [["http.cookies", "SimpleCookie"], ["http.cookies", "Morsel"]]
+    },
+    {
+      "vector_id": "H12-03",
+      "cve_id": "H12",
+      "category": "cookiejar_unpickler",
+      "expected_accept": true,
+      "globals": [["collections", "defaultdict"], ["http.cookies", "SimpleCookie"]]
+    },
+    {
+      "vector_id": "H12-04",
+      "cve_id": "H12",
+      "category": "cookiejar_unpickler",
+      "expected_accept": true,
+      "globals": [["builtins", "dict"], ["builtins", "tuple"]]
+    },
+    {
+      "vector_id": "H12-05",
+      "cve_id": "H12",
+      "category": "cookiejar_unpickler",
+      "expected_accept": true,
+      "globals": [["builtins", "set"], ["builtins", "frozenset"]]
+    },
+    {
+      "vector_id": "H12-06",
+      "cve_id": "H12",
+      "category": "cookiejar_unpickler",
+      "expected_accept": true,
+      "globals": [["collections", "defaultdict"], ["http.cookies", "SimpleCookie"], ["http.cookies", "Morsel"], ["builtins", "dict"]]
+    },
+    {
+      "vector_id": "H12-07",
+      "cve_id": "H12",
+      "category": "cookiejar_unpickler",
+      "expected_accept": false,
+      "globals": [["builtins", "chr"]]
+    },
+    {
+      "vector_id": "H12-08",
+      "cve_id": "H12",
+      "category": "cookiejar_unpickler",
+      "expected_accept": false,
+      "globals": [["collections", "OrderedDict"]]
+    },
+    {
+      "vector_id": "H12-09",
+      "cve_id": "H12",
+      "category": "cookiejar_unpickler",
+      "expected_accept": false,
+      "globals": [["datetime", "datetime"]]
+    },
+    {
+      "vector_id": "H12-10",
+      "cve_id": "H12",
+      "category": "cookiejar_unpickler",
+      "expected_accept": false,
+      "globals": [["pathlib", "Path"]]
+    },
+    {
+      "vector_id": "H12-11",
+      "cve_id": "H12",
+      "category": "cookiejar_unpickler",
+      "expected_accept": false,
+      "globals": [["functools", "partial"]]
+    },
+    {
+      "vector_id": "H12-12",
+      "cve_id": "H12",
+      "category": "cookiejar_unpickler",
+      "expected_accept": false,
+      "globals": [["http.cookies", "SimpleCookie"], ["operator", "attrgetter"]]
+    }
+  ]
+}

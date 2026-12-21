@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use AiohttpCodeCert in academic or security verification work, please cite this artifact."
+type: software
+title: "AiohttpCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of aiohttp v3.14.5 Async HTTP & WebSocket Invariants"
+version: "1.0.0"
+date-released: "2026-12-21"
+license: MIT
+repository-code: "https://github.com/inSeas0n/aiohttp-codecert"
+url: "https://jordanendres.com"
+authors:
+  - family-names: "Endres"
+    given-names: "Jordan D."
+    orcid: "https://orcid.org/0009-0007-1081-324X"
+    email: "jdendres93@gmail.com"
+keywords:
+  - "formal-verification"
+  - "lean4"
+  - "aiohttp"
+  - "python"
+  - "websocket-security"
+  - "http-security"
+  - "cve-reintroduction"
+  - "palomar"
+abstract: >-
+  Pure-Init Lean 4.37.0 real-code formal verification campaign certifying 12 verified
+  2025-2026 pure-Python aio-libs/aiohttp v3.14.5 CVEs across 4 async HTTP and WebSocket
+  security pillars, adopting ConstellationCore v1.1.0 (ByteSec and Protocol), bound via
+  Dual-Layer CPython 3.14 offline parity (144 Lean-emitted golden vectors, Pearson r = 1.0),
+  12/12 isolated TempDir CVE-reintroduction witnesses, 5/5 Palomar multi-kernel replay,
+  and Anti-Goodhart Dual-TCB accounting (1.98% project-owned Tier-1).

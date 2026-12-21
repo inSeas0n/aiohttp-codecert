@@ -1,0 +1,103 @@
+{
+  "schema": "aiohttp_codecert_live_audit/v1",
+  "ok": true,
+  "status": "CLEAR_PUBLIC_PATCHED_UPSTREAM",
+  "auto_embargo_latched": false,
+  "unpatched_live_vulns": 0,
+  "unpatched_defects_found": 0,
+  "upstream_repo": "https://github.com/aio-libs/aiohttp",
+  "upstream_tag": "v3.14.5",
+  "upstream_commit": "f17c631bddcfd4ec712342db28f1d3381a3fec71",
+  "upstream_head_matches_pin": true,
+  "pin_mismatches": [],
+  "threat_model_honored": true,
+  "security_extra_honored": true,
+  "audited_core_files": [
+    "aiohttp/_websocket/reader_py.py",
+    "aiohttp/base_protocol.py",
+    "aiohttp/client.py",
+    "aiohttp/client_ws.py",
+    "aiohttp/compression_utils.py",
+    "aiohttp/cookiejar.py",
+    "aiohttp/http_exceptions.py",
+    "aiohttp/http_parser.py",
+    "aiohttp/multipart.py",
+    "aiohttp/streams.py",
+    "aiohttp/web_protocol.py",
+    "aiohttp/web_request.py",
+    "aiohttp/web_ws.py"
+  ],
+  "excluded_per_threat_model": [
+    "aiohttp/_http_parser.pyx (Cython llhttp C extension; out of pure-Python scope)",
+    "aiohttp/_websocket/reader_c.pyx (Cython C extension; out of pure-Python scope)",
+    "THREAT_MODEL.md User: application-layer responsibilities"
+  ],
+  "offline_only": true,
+  "live_network_probes": 0,
+  "ghsa_patched_verified": true,
+  "historical_guards_checked": 12,
+  "historical_guards_present": 12,
+  "guard_results": [
+    {
+      "id": "H01",
+      "advisory_id": "CVE-2026-128132",
+      "guard_present": true
+    },
+    {
+      "id": "H02",
+      "advisory_id": "CVE-2026-54274",
+      "guard_present": true
+    },
+    {
+      "id": "H03",
+      "advisory_id": "CVE-2026-59881",
+      "guard_present": true
+    },
+    {
+      "id": "H04",
+      "advisory_id": "CVE-2026-128130",
+      "guard_present": true
+    },
+    {
+      "id": "H05",
+      "advisory_id": "CVE-2026-128129",
+      "guard_present": true
+    },
+    {
+      "id": "H06",
+      "advisory_id": "CVE-2026-54273",
+      "guard_present": true
+    },
+    {
+      "id": "H07",
+      "advisory_id": "CVE-2025-69223",
+      "guard_present": true
+    },
+    {
+      "id": "H08",
+      "advisory_id": "CVE-2026-128127",
+      "guard_present": true
+    },
+    {
+      "id": "H09",
+      "advisory_id": "CVE-2026-54278",
+      "guard_present": true
+    },
+    {
+      "id": "H10",
+      "advisory_id": "CVE-2026-34517",
+      "guard_present": true
+    },
+    {
+      "id": "H11",
+      "advisory_id": "CVE-2025-69227",
+      "guard_present": true
+    },
+    {
+      "id": "H12",
+      "advisory_id": "CVE-2026-34993",
+      "guard_present": true
+    }
+  ],
+  "findings": []
+}

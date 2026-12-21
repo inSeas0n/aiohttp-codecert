@@ -1,0 +1,38 @@
+{
+  "title": "AiohttpCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of aiohttp v3.14.5 Async HTTP & WebSocket Invariants",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-21",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Endres, Jordan D.",
+      "orcid": "0009-0007-1081-324X"
+    }
+  ],
+  "description": "Pure-Init Lean 4.37.0 real-code formal verification campaign certifying 12 verified 2025-2026 pure-Python aio-libs/aiohttp v3.14.5 CVEs (H01-H12) across 4 async HTTP and WebSocket pillars (WebSocket framing and queue overhead, HTTP/1 parser and backpressure, decompression/base64/stream bounds, and multipart post size, python -O ValueError guards, and restricted CookieJar unpickling). Adopts ConstellationCoreSingle.lean v1.1.0 (1c7e19f886f8, ByteSec + Protocol) with 37 project-owned public Lean theorems (51 incl. private; 25/25 Palomar axiom pins strictly <= {propext}, 0 Classical.choice, 0 Quot.sound, 0 sorryAx), 12 kernel-failing negative controls, 5/5 Palomar multi-kernel replay, 144/144 offline CPython 3.14 golden-vector parity (Pearson r = 1.0), 12/12 isolated TempDir CVE-reintroduction witnesses, and Anti-Goodhart Dual-TCB accounting (85 / 4,297 = 1.98% project-owned Tier-1; 6,333 full 5-strata LOC, 0-LOC delta vs rc trust-audit boundary). Independent research by Jordan D. Endres; not affiliated with Google LLC, Google DeepMind, Alphabet Inc., aio-libs/aiohttp, or Springer Nature / Nature Portfolio.",
+  "keywords": [
+    "formal verification",
+    "Lean 4",
+    "aiohttp",
+    "Python",
+    "WebSocket security",
+    "HTTP security",
+    "CVE reintroduction",
+    "Palomar",
+    "trusted computing base"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/inSeas0n/aiohttp-codecert",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://jordanendres.com",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "bug_id": "H04_http_tail_replay",
+  "advisory_id": "CVE-2026-128130",
+  "ghsa_id": "GHSA-28qf-cpwq-vmc2",
+  "upstream_commit": "47babd8c23ca79e2bae6cc8dcb5752b61e369fc7",
+  "patch": "patches/H04_http_tail_replay.diff",
+  "patch_sha256": "c24163630a7c06b2b9abdca60f1a1bbd3d9513407238eba49fdcb561124f8cbe",
+  "witness_token": "WITNESS_H04_HTTP_TAIL_DUPLICATE_REPLAY",
+  "lean_disproof_theorem": "AiohttpCodeCert.BugInjection.Historical.H04.h04_buggy_duplicates_parser_tail"
+}

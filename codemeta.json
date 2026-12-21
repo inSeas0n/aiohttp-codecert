@@ -1,0 +1,39 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "AiohttpCodeCert: Pure-Init Lean 4.37.0 Real-Code Formal Verification of aiohttp v3.14.5 Async HTTP & WebSocket Invariants",
+  "version": "1.0.0",
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21",
+  "license": "https://spdx.org/licenses/MIT",
+  "codeRepository": "https://github.com/inSeas0n/aiohttp-codecert",
+  "url": "https://jordanendres.com",
+  "programmingLanguage": [
+    "Lean 4",
+    "Python"
+  ],
+  "runtimePlatform": [
+    "Lean 4.37.0 (Pure-Init)",
+    "CPython 3.14"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0007-1081-324X",
+      "givenName": "Jordan D.",
+      "familyName": "Endres",
+      "email": "jdendres93@gmail.com"
+    }
+  ],
+  "description": "Pure-Init Lean 4.37.0 real-code formal verification of aio-libs/aiohttp v3.14.5 async HTTP and WebSocket security invariants across 12 verified 2025-2026 pure-Python CVEs, 144 offline CPython 3.14 golden vectors, 12/12 isolated TempDir CVE-reintroduction witnesses, and 5/5 Palomar kernel replay (1.98% project-owned Tier-1 TCB).",
+  "keywords": [
+    "formal-verification",
+    "lean4",
+    "aiohttp",
+    "python",
+    "websocket",
+    "http",
+    "security",
+    "palomar"
+  ]
+}

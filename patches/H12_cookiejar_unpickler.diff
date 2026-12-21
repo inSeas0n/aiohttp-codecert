@@ -1,0 +1,14 @@
+--- a/aiohttp/cookiejar.py
++++ b/aiohttp/cookiejar.py
+@@ -271,9 +271,9 @@
+         else:
+             self._load_json_data(data)
+             return
+-        # Fall back to legacy pickle format with restricted unpickler
++        # Reverted: unrestricted pickle.load fallback
+         with file_path.open(mode="rb") as f:
+-            pickled = _RestrictedCookieUnpickler(f).load()
++            pickled = pickle.load(f)
+         loaded = self._new_loading_jar()
+         for (domain, _), cookies in pickled.items():
+             response_url = URL.build(scheme="https", host=domain) if domain else URL()

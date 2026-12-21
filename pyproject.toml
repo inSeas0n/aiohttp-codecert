@@ -1,0 +1,61 @@
+[project]
+name = "aiohttp-codecert"
+version = "1.0.0"
+description = "Pure-Init Lean 4.37.0 real-code formal verification of aio-libs/aiohttp v3.14.5 async HTTP and WebSocket security invariants (12 pure-Python CVEs, 100% offline CPython 3.14 parity and isolated TempDir CVE-reintroduction)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.14,<3.15"
+authors = [
+  { name = "Jordan D. Endres", email = "jdendres93@gmail.com" },
+]
+keywords = ["formal-verification", "lean4", "aiohttp", "python", "security", "http", "websocket"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+  "ruff>=0.15.0",
+  "ty>=0.0.1a7",
+  "aiohappyeyeballs>=2.5.0",
+  "aiosignal>=1.4.0",
+  "attrs>=17.3.0",
+  "frozenlist>=1.1.1",
+  "multidict>=6.0.0",
+  "propcache>=0.2.0",
+  "yarl>=1.17.0",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3.0",
+  "ruff>=0.15.0",
+  "ty>=0.0.1a7",
+  "aiohappyeyeballs>=2.5.0",
+  "aiosignal>=1.4.0",
+  "attrs>=17.3.0",
+  "frozenlist>=1.1.1",
+  "multidict>=6.0.0",
+  "propcache>=0.2.0",
+  "yarl>=1.17.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
+
+[tool.ruff]
+target-version = "py314"
+line-length = 100
+exclude = ["third_party", "lean/.lake", ".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.ty.environment]
+python-version = "3.14"
+extra-paths = ["third_party/aiohttp"]
+
+[tool.ty.src]
+exclude = ["third_party", "lean/.lake", ".venv"]

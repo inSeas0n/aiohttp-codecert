@@ -1,0 +1,23 @@
+--- a/aiohttp/_websocket/reader_py.py
++++ b/aiohttp/_websocket/reader_py.py
+@@ -182,8 +182,8 @@
+         self,
+         queue: WebSocketDataQueue,
+         max_msg_size: int,
+-        compress: bool,
+-        decode_text: bool,
++        compress: bool = True,
++        decode_text: bool = True,
+     ) -> None:
+         self.queue = queue
+         self._max_msg_size = max_msg_size
+--- a/aiohttp/client.py
++++ b/aiohttp/client.py
+@@ -1441,7 +1441,6 @@
+             ws_resp._parser = WebSocketReader(
+                 reader,
+                 max_msg_size,
+-                compress=bool(compress),
+                 decode_text=decode_text,
+             )
+             cb = None if heartbeat is None else ws_resp._on_data_received

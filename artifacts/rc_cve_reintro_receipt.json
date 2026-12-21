@@ -1,0 +1,211 @@
+{
+  "schema": "connectome.trust_audit.cve_reintro.v1",
+  "ok": true,
+  "passed": true,
+  "verdict": "PASS_ALL_BUGS_CAUGHT",
+  "repo_root": ".",
+  "total_cases": 12,
+  "passed_cases": 12,
+  "failed_cases": 0,
+  "live_repo_unchanged": true,
+  "cases": [
+    {
+      "case_id": "H01_ws_queue_overhead",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 1.354,
+      "matched_tokens": [
+        "WITNESS_H01_WS_QUEUE_OVERHEAD_BYPASS"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H01_WS_QUEUE_OVERHEAD_BYPASS']",
+      "stdout_tail": "est_witnesses.py:204: in test_h01_ws_queue_overhead\n    raise AssertionError(\nE   AssertionError: WITNESS_H01_WS_QUEUE_OVERHEAD_BYPASS: charged=0, paused=False\n=========================== short test summary info ===========================\nFAILED harness/test_witnesses.py::test_h01_ws_queue_overhead - AssertionError...\n====================== 1 failed, 11 deselected in 0.46s =======================",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H02_ws_header_oversize",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 1.327,
+      "matched_tokens": [
+        "WITNESS_H02_WS_HEADER_OVERSIZE_BUFFERED"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H02_WS_HEADER_OVERSIZE_BUFFERED']",
+      "stdout_tail": "t_witnesses.py:227: in test_h02_ws_header_oversize\n    raise AssertionError(\nE   AssertionError: WITNESS_H02_WS_HEADER_OVERSIZE_BUFFERED: exc=None, buffered=16\n=========================== short test summary info ===========================\nFAILED harness/test_witnesses.py::test_h02_ws_header_oversize - AssertionErro...\n====================== 1 failed, 11 deselected in 0.44s =======================",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H03_ws_unnegotiated_rsv1",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 1.321,
+      "matched_tokens": [
+        "WITNESS_H03_WS_UNNEGOTIATED_RSV1_ACCEPTED"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H03_WS_UNNEGOTIATED_RSV1_ACCEPTED']",
+      "stdout_tail": "esses.py:300: in test_h03_ws_unnegotiated_rsv1\n    raise AssertionError(\nE   AssertionError: WITNESS_H03_WS_UNNEGOTIATED_RSV1_ACCEPTED: compress=True, exc=None\n=========================== short test summary info ===========================\nFAILED harness/test_witnesses.py::test_h03_ws_unnegotiated_rsv1 - AssertionEr...\n====================== 1 failed, 11 deselected in 0.44s =======================",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H04_http_tail_replay",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 1.331,
+      "matched_tokens": [
+        "WITNESS_H04_HTTP_TAIL_DUPLICATE_REPLAY"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H04_HTTP_TAIL_DUPLICATE_REPLAY']",
+      "stdout_tail": ": in test_h04_http_tail_replay\n    raise AssertionError(\nE   AssertionError: WITNESS_H04_HTTP_TAIL_DUPLICATE_REPLAY: len(parser_tail)=81, len(returned_tail)=81\n=========================== short test summary info ===========================\nFAILED harness/test_witnesses.py::test_h04_http_tail_replay - AssertionError:...\n====================== 1 failed, 11 deselected in 0.44s =======================",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H05_upgraded_tail_pause",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 1.328,
+      "matched_tokens": [
+        "WITNESS_H05_UPGRADED_TAIL_UNBOUNDED"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H05_UPGRADED_TAIL_UNBOUNDED']",
+      "stdout_tail": "t_h05_upgraded_tail_pause\n    raise AssertionError(\nE   AssertionError: WITNESS_H05_UPGRADED_TAIL_UNBOUNDED: tail_len=512, buf_paused=False, trans_paused=False\n=========================== short test summary info ===========================\nFAILED harness/test_witnesses.py::test_h05_upgraded_tail_pause - AssertionErr...\n====================== 1 failed, 11 deselected in 0.45s =======================",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H06_http_pipeline_queue_bound",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 1.334,
+      "matched_tokens": [
+        "WITNESS_H06_PIPELINE_QUEUE_UNBOUNDED"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H06_PIPELINE_QUEUE_UNBOUNDED']",
+      "stdout_tail": "6_http_pipeline_queue_bound\n    raise AssertionError(\nE   AssertionError: WITNESS_H06_PIPELINE_QUEUE_UNBOUNDED: queued=10, buf_paused=False, trans_paused=False\n=========================== short test summary info ===========================\nFAILED harness/test_witnesses.py::test_h06_http_pipeline_queue_bound - Assert...\n====================== 1 failed, 11 deselected in 0.45s =======================",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H07_deflate_max_length",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 1.351,
+      "matched_tokens": [
+        "WITNESS_H07_DEFLATE_UNBOUNDED_EXPAND"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H07_DEFLATE_UNBOUNDED_EXPAND']",
+      "stdout_tail": "n test_h07_deflate_max_length\n    raise AssertionError(\nE   AssertionError: WITNESS_H07_DEFLATE_UNBOUNDED_EXPAND: emitted=262144, more=True, zlib=1.3.1.zlib-ng\n=========================== short test summary info ===========================\nFAILED harness/test_witnesses.py::test_h07_deflate_max_length - AssertionErro...\n====================== 1 failed, 11 deselected in 0.45s =======================",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H08_multipart_base64_cap",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 1.314,
+      "matched_tokens": [
+        "WITNESS_H08_MULTIPART_BASE64_OVERREAD"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H08_MULTIPART_BASE64_OVERREAD']",
+      "stdout_tail": "es.py:413: in test_h08_multipart_base64_cap\n    raise AssertionError(\nE   AssertionError: WITNESS_H08_MULTIPART_BASE64_OVERREAD: returned 213 bytes for size=16\n=========================== short test summary info ===========================\nFAILED harness/test_witnesses.py::test_h08_multipart_base64_cap - AssertionEr...\n====================== 1 failed, 11 deselected in 0.44s =======================",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H09_stream_read_nowait_reentrant",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 1.322,
+      "matched_tokens": [
+        "WITNESS_H09_STREAM_REENTRANT_DRAIN_OVERFLOW"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H09_STREAM_REENTRANT_DRAIN_OVERFLOW']",
+      "stdout_tail": "est_h09_stream_read_nowait_reentrant\n    raise AssertionError(\nE   AssertionError: WITNESS_H09_STREAM_REENTRANT_DRAIN_OVERFLOW: drained_bytes=112, rem_chunks=0\n=========================== short test summary info ===========================\nFAILED harness/test_witnesses.py::test_h09_stream_read_nowait_reentrant - Ass...\n====================== 1 failed, 11 deselected in 0.44s =======================",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H10_multipart_post_max_size",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 1.323,
+      "matched_tokens": [
+        "WITNESS_H10_MULTIPART_POST_MAX_SIZE_BYPASS"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H10_MULTIPART_POST_MAX_SIZE_BYPASS']",
+      "stdout_tail": "ltipart_post_max_size\n    raise AssertionError(\nE   AssertionError: WITNESS_H10_MULTIPART_POST_MAX_SIZE_BYPASS: 3x200B fields accepted with client_max_size=512\n=========================== short test summary info ===========================\nFAILED harness/test_witnesses.py::test_h10_multipart_post_max_size - Assertio...\n====================== 1 failed, 11 deselected in 0.44s =======================",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H11_assert_to_valueerror",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 2.002,
+      "matched_tokens": [
+        "WITNESS_H11_ASSERT_STRIPPED_UNDER_PY_O"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H11_ASSERT_STRIPPED_UNDER_PY_O']",
+      "stdout_tail": "41: in test_h11_assert_to_valueerror\n    raise AssertionError(\nE   AssertionError: WITNESS_H11_ASSERT_STRIPPED_UNDER_PY_O: rc=10, out='BYPASS_EOF_CRLF', err=''\n=========================== short test summary info ===========================\nFAILED harness/test_witnesses.py::test_h11_assert_to_valueerror - AssertionEr...\n====================== 1 failed, 11 deselected in 1.09s =======================",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H12_cookiejar_unpickler",
+      "category": "Historical",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 1.413,
+      "matched_tokens": [
+        "WITNESS_H12_COOKIEJAR_UNRESTRICTED_PICKLE"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H12_COOKIEJAR_UNRESTRICTED_PICKLE']",
+      "stdout_tail": "sertionError(\nE   AssertionError: WITNESS_H12_COOKIEJAR_UNRESTRICTED_PICKLE: disallowed global executed (AttributeError: 'str' object has no attribute 'items')\n=========================== short test summary info ===========================\nFAILED harness/test_witnesses.py::test_h12_cookiejar_unpickler - AssertionErr...\n====================== 1 failed, 11 deselected in 0.45s =======================",
+      "stderr_tail": ""
+    }
+  ],
+  "generated_utc": "2026-12-21T12:53:22Z",
+  "gpu_vram_mib": 0,
+  "read_only": true,
+  "receipt_written": false,
+  "receipt_path": null,
+  "write_blocked_reason": null
+}

@@ -1,0 +1,37 @@
+--- a/aiohttp/http_parser.py
++++ b/aiohttp/http_parser.py
+@@ -376,17 +376,6 @@
+             # read HTTP message (request/response line + headers), \r\n\r\n
+             # and split by lines
+             if self._payload_parser is None and not self._upgraded:
+-                if (
+-                    self._max_msg_queue_size
+-                    and self._msg_in_flight >= self._max_msg_queue_size
+-                ):
+-                    # Queue full: buffer the rest and stop. Safe pause point;
+-                    # any preceding body is consumed before the next request
+-                    # line. Resumes via feed_data(b"") when the queue drains.
+-                    self._tail = data[start_pos:]
+-                    # The remainder now lives in self._tail only. Don't return it.
+-                    data = EMPTY
+-                    break
+                 pos = data.find(SEP, start_pos)
+                 # consume \r\n
+                 if pos == start_pos and not self._lines:
+--- a/aiohttp/web_protocol.py
++++ b/aiohttp/web_protocol.py
+@@ -459,14 +459,6 @@
+             if messages and waiter is not None and not waiter.done():
+                 # don't set result twice
+                 waiter.set_result(None)
+-
+-            # Queue full: pause the transport (the parser already stopped
+-            # emitting). start() resumes as it drains the queue.
+-            if (
+-                not self._buffer_paused
+-                and len(self._messages) >= self._max_msg_queue_size
+-            ):
+-                self._pause_reading_for_buffer()
+ 
+             self._upgraded = upgraded
+             if upgraded and tail:

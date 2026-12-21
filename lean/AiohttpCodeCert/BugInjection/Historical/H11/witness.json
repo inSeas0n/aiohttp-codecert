@@ -1,0 +1,10 @@
+{
+  "bug_id": "H11_assert_to_valueerror",
+  "advisory_id": "CVE-2025-69227",
+  "ghsa_id": "GHSA-jj3x-wxrx-4x23",
+  "upstream_commit": "bc1319ec3cbff9438a758951a30907b072561259",
+  "patch": "patches/H11_assert_to_valueerror.diff",
+  "patch_sha256": "7cb77b09900c488f5accb50b1626d18f18ff84b034b0c9a0f8c0b0f6f73cfc66",
+  "witness_token": "WITNESS_H11_ASSERT_STRIPPED_UNDER_PY_O",
+  "lean_disproof_theorem": "AiohttpCodeCert.BugInjection.Historical.H11.h11_buggy_strips_asserts_under_py_o"
+}

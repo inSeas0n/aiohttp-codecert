@@ -1,0 +1,26 @@
+{
+  "schema": "upstream_pin/v1",
+  "upstream_repo": "https://github.com/aio-libs/aiohttp",
+  "tag": "v3.14.5",
+  "version": "3.14.5",
+  "commit_sha": "f17c631bddcfd4ec712342db28f1d3381a3fec71",
+  "license": "Apache-2.0",
+  "pure_python_env": "AIOHTTP_NO_EXTENSIONS=1",
+  "pinned_files_count": 13,
+  "digest_normalization": "LF",
+  "file_sha256": {
+    "aiohttp/_websocket/reader_py.py": "8d1e9792c11de8d7aac6827b882451dedd54539b2f4f560dbbb5397ccdff530b",
+    "aiohttp/base_protocol.py": "88c31ec8c16e99dff3f101e2e38a813878af4879adf394ad89090b183a742c64",
+    "aiohttp/client.py": "61eaeff40f0294666a3438c751698b7777b301fe8d43fc569bfa9c9ec33f8787",
+    "aiohttp/client_ws.py": "35246f7732ab36b17713c1a82337ba8e20f83a1523f1c5988f828f073796a6fe",
+    "aiohttp/compression_utils.py": "cc1f2d52b2fabbbda34bce79f5edc6f0fa784036250d8fb7c5231bf08de0c3ff",
+    "aiohttp/cookiejar.py": "ed3a0ecc55983443adfc409020bd0fbf27f33c6d0d79f1da99358d3bf03877ea",
+    "aiohttp/http_exceptions.py": "2359f2a29b75b185741aaa56dab6b8a670a615c3aa3280c2e1d10b821124da52",
+    "aiohttp/http_parser.py": "0f8ff5637605c4ec879330a9785744fc1d50e621e8c36d38d2539d3c0bf97da6",
+    "aiohttp/multipart.py": "c1436dbf370e052bdf3b28481d841dcab9e8dbf0db9bfee8599a33dd1d788234",
+    "aiohttp/streams.py": "14c7f018cea18a4b83bc0336a07c16e5d3e4b07479a6192893c9b3bddf43ecb7",
+    "aiohttp/web_protocol.py": "64a27fa5d0ae7906d705dd95318601a59908f74b2594d99d5c4ae5bf72e28f80",
+    "aiohttp/web_request.py": "00f9eddf058f708617a0bc3456b548124f8d57b99c6ab7c5aa162267f942713d",
+    "aiohttp/web_ws.py": "b75db90128267f0a01331859c68fde05e71314c4dde2d48ba4435e39fd010f35"
+  }
+}

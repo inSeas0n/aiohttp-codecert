@@ -1,0 +1,58 @@
+{
+  "schema": "palomar_comparator/v1",
+  "repo": "aiohttp-codecert",
+  "lake_dir": "lean",
+  "solution_module": "AiohttpCodeCert",
+  "challenge_file": "lean/Challenge.lean",
+  "lean_toolchain": "leanprover/lean4:v4.37.0",
+  "axioms_allowed": [
+    "propext"
+  ],
+  "comparator_hash": "6d4aa2ef168a7ee26d9a75fa837275b15e62a0c2666b8b3e098ea62748ce9b80",
+  "paranoid_kernel_receipt": {
+    "lean_check_level": "KERNEL_PARANOID",
+    "kernels_passed": [
+      "con-leche",
+      "con-ron",
+      "lean-kernel-challenge",
+      "leanchecker-paranoid",
+      "nanoda_bin"
+    ],
+    "kernels_skipped": [
+      "lean4lean:incompatible_olean_header_v4.37.0"
+    ],
+    "paranoid_theorems_checked": 25
+  },
+  "file_sha256": {
+    "lean/lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e",
+    "lean/lakefile.toml": "5e84aebbdf240b51871eec00b0af1f2415ce544067934cb42d4be334b8960a7b",
+    "lean/lake-manifest.json": "861d7db824cf26e9e5a32482f91d5a80736ea193cd19aeaa7f33c3e1d765da07"
+  },
+  "theorems": [
+    "AiohttpCodeCert.Proofs.MasterSoundness.all_aiohttp_security_invariants_sound",
+    "AiohttpCodeCert.Proofs.WebSocketProofs.h01_ws_queue_overhead_pause",
+    "AiohttpCodeCert.Proofs.WebSocketProofs.h02_ws_header_oversize_rejected",
+    "AiohttpCodeCert.Proofs.WebSocketProofs.h03_ws_unnegotiated_rsv1_rejected",
+    "AiohttpCodeCert.Proofs.HttpParserProofs.h04_http_tail_no_duplicate_replay",
+    "AiohttpCodeCert.Proofs.HttpParserProofs.h05_upgraded_tail_pauses_at_bufsize",
+    "AiohttpCodeCert.Proofs.HttpParserProofs.h06_pipeline_queue_bounded_and_paused",
+    "AiohttpCodeCert.Proofs.DecompBodyProofs.h07_deflate_max_length_bounded",
+    "AiohttpCodeCert.Proofs.DecompBodyProofs.h08_multipart_base64_chunk_capped",
+    "AiohttpCodeCert.Proofs.DecompBodyProofs.h09_stream_read_nowait_reentrant_bounded",
+    "AiohttpCodeCert.Proofs.FormCookieProofs.h10_multipart_post_cumulative_max_size",
+    "AiohttpCodeCert.Proofs.FormCookieProofs.h11_security_checks_enforced_under_py_o",
+    "AiohttpCodeCert.Proofs.FormCookieProofs.h12_cookiejar_restricted_unpickler",
+    "AiohttpCodeCert.BugInjection.Historical.H01.h01_buggy_omits_ws_queue_overhead",
+    "AiohttpCodeCert.BugInjection.Historical.H02.h02_buggy_buffers_oversized_ws_header",
+    "AiohttpCodeCert.BugInjection.Historical.H03.h03_buggy_accepts_unnegotiated_rsv1",
+    "AiohttpCodeCert.BugInjection.Historical.H04.h04_buggy_duplicates_parser_tail",
+    "AiohttpCodeCert.BugInjection.Historical.H05.h05_buggy_never_pauses_upgraded_tail",
+    "AiohttpCodeCert.BugInjection.Historical.H06.h06_buggy_allows_unbounded_pipeline_queue",
+    "AiohttpCodeCert.BugInjection.Historical.H07.h07_buggy_expands_deflate_unboundedly",
+    "AiohttpCodeCert.BugInjection.Historical.H08.h08_buggy_overreads_base64_multipart",
+    "AiohttpCodeCert.BugInjection.Historical.H09.h09_buggy_drains_reentrant_stream_refill",
+    "AiohttpCodeCert.BugInjection.Historical.H10.h10_buggy_bypasses_cumulative_post_max_size",
+    "AiohttpCodeCert.BugInjection.Historical.H11.h11_buggy_strips_asserts_under_py_o",
+    "AiohttpCodeCert.BugInjection.Historical.H12.h12_buggy_unpickles_disallowed_global"
+  ]
+}

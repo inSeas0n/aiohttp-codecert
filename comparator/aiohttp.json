@@ -1,0 +1,163 @@
+{
+  "schema": "aiohttp_codecert_comparator/v1",
+  "upstream_repo": "https://github.com/aio-libs/aiohttp",
+  "upstream_tag": "v3.14.5",
+  "upstream_commit": "f17c631bddcfd4ec712342db28f1d3381a3fec71",
+  "solution_module": "AiohttpCodeCert",
+  "lake_dir": "lean",
+  "lean_toolchain": "leanprover/lean4:v4.37.0",
+  "comparator_hash": "6d4aa2ef168a7ee26d9a75fa837275b15e62a0c2666b8b3e098ea62748ce9b80",
+  "paranoid_kernel_receipt": {
+    "lean_check_level": "KERNEL_PARANOID",
+    "kernels_passed": [
+      "con-leche",
+      "con-ron",
+      "lean-kernel-challenge",
+      "leanchecker-paranoid",
+      "nanoda_bin"
+    ],
+    "kernels_skipped": [
+      "lean4lean:incompatible_olean_header_v4.37.0"
+    ],
+    "paranoid_theorems_checked": 25
+  },
+  "total_vectors": 144,
+  "advisory_bindings": [
+    {
+      "id": "H01",
+      "advisory_id": "CVE-2026-128132",
+      "ghsa_id": "GHSA-5rmc-48h2-hvcm",
+      "upstream_commit": "0ae507423f681161efa77d20052b4054397c7fb6",
+      "companion_commit": null,
+      "soundness_theorem": "AiohttpCodeCert.Proofs.WebSocketProofs.h01_ws_queue_overhead_pause",
+      "disproof_theorem": "AiohttpCodeCert.BugInjection.Historical.H01.h01_buggy_omits_ws_queue_overhead",
+      "witness_token": "WITNESS_H01_WS_QUEUE_OVERHEAD_BYPASS",
+      "axioms": []
+    },
+    {
+      "id": "H02",
+      "advisory_id": "CVE-2026-54274",
+      "ghsa_id": "GHSA-xcgm-r5h9-7989",
+      "upstream_commit": "14b6ee851fb16ec199acb950de0c82d476799e7d",
+      "companion_commit": null,
+      "soundness_theorem": "AiohttpCodeCert.Proofs.WebSocketProofs.h02_ws_header_oversize_rejected",
+      "disproof_theorem": "AiohttpCodeCert.BugInjection.Historical.H02.h02_buggy_buffers_oversized_ws_header",
+      "witness_token": "WITNESS_H02_WS_HEADER_OVERSIZE_BUFFERED",
+      "axioms": []
+    },
+    {
+      "id": "H03",
+      "advisory_id": "CVE-2026-59881",
+      "ghsa_id": "GHSA-mq44-7p77-q5h7",
+      "upstream_commit": "47fb6ae354d4fa22048f4dbe7dbf82b625f0a2f6",
+      "companion_commit": null,
+      "soundness_theorem": "AiohttpCodeCert.Proofs.WebSocketProofs.h03_ws_unnegotiated_rsv1_rejected",
+      "disproof_theorem": "AiohttpCodeCert.BugInjection.Historical.H03.h03_buggy_accepts_unnegotiated_rsv1",
+      "witness_token": "WITNESS_H03_WS_UNNEGOTIATED_RSV1_ACCEPTED",
+      "axioms": []
+    },
+    {
+      "id": "H04",
+      "advisory_id": "CVE-2026-128130",
+      "ghsa_id": "GHSA-28qf-cpwq-vmc2",
+      "upstream_commit": "47babd8c23ca79e2bae6cc8dcb5752b61e369fc7",
+      "companion_commit": null,
+      "soundness_theorem": "AiohttpCodeCert.Proofs.HttpParserProofs.h04_http_tail_no_duplicate_replay",
+      "disproof_theorem": "AiohttpCodeCert.BugInjection.Historical.H04.h04_buggy_duplicates_parser_tail",
+      "witness_token": "WITNESS_H04_HTTP_TAIL_DUPLICATE_REPLAY",
+      "axioms": []
+    },
+    {
+      "id": "H05",
+      "advisory_id": "CVE-2026-128129",
+      "ghsa_id": "GHSA-pw86-h8fm-j323",
+      "upstream_commit": "3d850ee9b92573c7e913821cbcb96005beb3f4df",
+      "companion_commit": null,
+      "soundness_theorem": "AiohttpCodeCert.Proofs.HttpParserProofs.h05_upgraded_tail_pauses_at_bufsize",
+      "disproof_theorem": "AiohttpCodeCert.BugInjection.Historical.H05.h05_buggy_never_pauses_upgraded_tail",
+      "witness_token": "WITNESS_H05_UPGRADED_TAIL_UNBOUNDED",
+      "axioms": []
+    },
+    {
+      "id": "H06",
+      "advisory_id": "CVE-2026-54273",
+      "ghsa_id": "GHSA-4fvr-rgm6-gqmc",
+      "upstream_commit": "dfdfa9d5aad5d21f91c79fb2ceeba0f8046cb6cf",
+      "companion_commit": null,
+      "soundness_theorem": "AiohttpCodeCert.Proofs.HttpParserProofs.h06_pipeline_queue_bounded_and_paused",
+      "disproof_theorem": "AiohttpCodeCert.BugInjection.Historical.H06.h06_buggy_allows_unbounded_pipeline_queue",
+      "witness_token": "WITNESS_H06_PIPELINE_QUEUE_UNBOUNDED",
+      "axioms": []
+    },
+    {
+      "id": "H07",
+      "advisory_id": "CVE-2025-69223",
+      "ghsa_id": "GHSA-6mq8-rvhq-8wgg",
+      "upstream_commit": "2b920c39002cee0ec5b402581779bbaaf7c9138a",
+      "companion_commit": null,
+      "soundness_theorem": "AiohttpCodeCert.Proofs.DecompBodyProofs.h07_deflate_max_length_bounded",
+      "disproof_theorem": "AiohttpCodeCert.BugInjection.Historical.H07.h07_buggy_expands_deflate_unboundedly",
+      "witness_token": "WITNESS_H07_DEFLATE_UNBOUNDED_EXPAND",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "id": "H08",
+      "advisory_id": "CVE-2026-128127",
+      "ghsa_id": "GHSA-24c4-3p7v-29cm",
+      "upstream_commit": "a555ab698e08e9baea7386d5b4c0761cb8956fdd",
+      "companion_commit": null,
+      "soundness_theorem": "AiohttpCodeCert.Proofs.DecompBodyProofs.h08_multipart_base64_chunk_capped",
+      "disproof_theorem": "AiohttpCodeCert.BugInjection.Historical.H08.h08_buggy_overreads_base64_multipart",
+      "witness_token": "WITNESS_H08_MULTIPART_BASE64_OVERREAD",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "id": "H09",
+      "advisory_id": "CVE-2026-54278",
+      "ghsa_id": "GHSA-g3cq-j2xw-wf74",
+      "upstream_commit": "4f7480e474cccc6a8cc2c92ad3f17a31dedf8232",
+      "companion_commit": null,
+      "soundness_theorem": "AiohttpCodeCert.Proofs.DecompBodyProofs.h09_stream_read_nowait_reentrant_bounded",
+      "disproof_theorem": "AiohttpCodeCert.BugInjection.Historical.H09.h09_buggy_drains_reentrant_stream_refill",
+      "witness_token": "WITNESS_H09_STREAM_REENTRANT_DRAIN_OVERFLOW",
+      "axioms": []
+    },
+    {
+      "id": "H10",
+      "advisory_id": "CVE-2026-34517",
+      "ghsa_id": "GHSA-3wq7-rqq7-wx6j",
+      "upstream_commit": "cbb774f38330563422ca0c413a71021d7b944145",
+      "companion_commit": "b7dbd35375aedbcd712cbae8ad513d56d11cce60",
+      "soundness_theorem": "AiohttpCodeCert.Proofs.FormCookieProofs.h10_multipart_post_cumulative_max_size",
+      "disproof_theorem": "AiohttpCodeCert.BugInjection.Historical.H10.h10_buggy_bypasses_cumulative_post_max_size",
+      "witness_token": "WITNESS_H10_MULTIPART_POST_MAX_SIZE_BYPASS",
+      "axioms": []
+    },
+    {
+      "id": "H11",
+      "advisory_id": "CVE-2025-69227",
+      "ghsa_id": "GHSA-jj3x-wxrx-4x23",
+      "upstream_commit": "bc1319ec3cbff9438a758951a30907b072561259",
+      "companion_commit": null,
+      "soundness_theorem": "AiohttpCodeCert.Proofs.FormCookieProofs.h11_security_checks_enforced_under_py_o",
+      "disproof_theorem": "AiohttpCodeCert.BugInjection.Historical.H11.h11_buggy_strips_asserts_under_py_o",
+      "witness_token": "WITNESS_H11_ASSERT_STRIPPED_UNDER_PY_O",
+      "axioms": []
+    },
+    {
+      "id": "H12",
+      "advisory_id": "CVE-2026-34993",
+      "ghsa_id": "GHSA-jg22-mg44-37j8",
+      "upstream_commit": "dcf40f30637e8752c76781cf6703b5a236749a00",
+      "companion_commit": null,
+      "soundness_theorem": "AiohttpCodeCert.Proofs.FormCookieProofs.h12_cookiejar_restricted_unpickler",
+      "disproof_theorem": "AiohttpCodeCert.BugInjection.Historical.H12.h12_buggy_unpickles_disallowed_global",
+      "witness_token": "WITNESS_H12_COOKIEJAR_UNRESTRICTED_PICKLE",
+      "axioms": []
+    }
+  ]
+}

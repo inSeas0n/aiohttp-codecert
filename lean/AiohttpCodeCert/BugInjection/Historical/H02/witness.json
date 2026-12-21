@@ -1,0 +1,10 @@
+{
+  "bug_id": "H02_ws_header_oversize",
+  "advisory_id": "CVE-2026-54274",
+  "ghsa_id": "GHSA-xcgm-r5h9-7989",
+  "upstream_commit": "14b6ee851fb16ec199acb950de0c82d476799e7d",
+  "patch": "patches/H02_ws_header_oversize.diff",
+  "patch_sha256": "e186a997688ea92d52b08118e9665fe64698eb35c3367f2d788db62541c62feb",
+  "witness_token": "WITNESS_H02_WS_HEADER_OVERSIZE_BUFFERED",
+  "lean_disproof_theorem": "AiohttpCodeCert.BugInjection.Historical.H02.h02_buggy_buffers_oversized_ws_header"
+}
